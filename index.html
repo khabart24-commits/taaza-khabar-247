@@ -1,0 +1,1864 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>TAAZA KHABAR 247 · Live Result & Record Chart</title>
+<meta name="description" content="TAAZA KHABAR 247 par dekhein live updates aur record chart: Bombay 32, Lucknow Shahar, Delhi Bazar, MP City, Shri Ganesh, Shimla Super, Faridabad, Jaisalmer New, Ghaziabad, Dharavi, Gali aur Disawer ki sabse pehle khabar.">
+<meta name="keywords" content="taaza khabar 247, taaza khabar, live result, record chart, bombay 32, lucknow city, delhi bazar, mp city, shri ganesh, shimla super, faridabad, jaisalmer new, ghaziabad, dharavi, gali, disawer">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='50' fill='%23007a3d'/%3E%3Ctext x='50' y='63' font-family='Arial' font-size='40' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ETH%3C/text%3E%3C/svg%3E">
+
+<style>
+  :root {
+    --theme-color: #007a3d;
+    --theme-dark: #005229;
+    --theme-light: #e8f5e9;
+    --skf-bg: #f4f4f4;
+    --skf-border: #cccccc;
+    --skf-text: #111111;
+    --skf-muted: #555555;
+    --skf-amber: #ffbe00;
+    --skf-dark-header: #1c1c1c;
+    --skf-row-alt: #f9f9f9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; -webkit-tap-highlight-color: transparent; }
+  body { background-color: var(--skf-bg); color: var(--skf-text); display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 0; margin: 0; width: 100%; overflow-x: hidden; }
+  
+  /* ===== FESTIVAL FALLING ELEMENTS OVERLAY ===== */
+  #festivalParticlesContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9998;
+    overflow: hidden;
+  }
+  .festival-particle {
+    position: absolute;
+    top: -40px;
+    user-select: none;
+    animation: festivalFall linear infinite;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.4));
+  }
+  @keyframes festivalFall {
+    0% { transform: translateY(-40px) rotate(0deg) translateX(0px); opacity: 0; }
+    10% { opacity: 1; }
+    50% { transform: translateY(50vh) rotate(180deg) translateX(20px); }
+    90% { opacity: 1; }
+    100% { transform: translateY(105vh) rotate(360deg) translateX(-20px); opacity: 0; }
+  }
+
+  /* ===== FESTIVAL GREETING STRIP ===== */
+  #festivalGreetingBar {
+    display: none;
+    width: 100%;
+    background: linear-gradient(90deg, #111, var(--theme-dark), #111);
+    color: #fff;
+    text-align: center;
+    padding: 8px 12px;
+    font-size: clamp(13px, 3vw, 16px);
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid var(--theme-color);
+  }
+  #festivalGreetingBar.active { display: block; }
+
+  /* ===== CLASSIC NAVIGATION BAR ===== */
+  .nav-container {
+    width: 100%;
+    background-color: #111111;
+    padding: 8px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    border-bottom: 3px solid var(--theme-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .nav-btn {
+    background-color: #2b2b2b;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 7px 14px;
+    border: 1px solid #444444;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-transform: uppercase;
+    white-space: nowrap;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .nav-btn:hover { background-color: var(--theme-color); border-color: var(--theme-color); color: #ffffff; }
+  .nav-btn.active { background-color: var(--theme-color) !important; border-color: var(--theme-color) !important; color: #ffffff !important; }
+  .nav-btn.admin-btn { background-color: #b71c1c; border-color: #b71c1c; color: #ffffff; }
+  @media (max-width: 480px) {
+    .nav-container { gap: 4px; padding: 6px 5px; }
+    .nav-btn { font-size: 11px; padding: 6px 10px; }
+  }
+
+  .page-section { display: none; width: 100%; max-width: 980px; flex-grow: 1; background: #ffffff; border-left: 1px solid #ddd; border-right: 1px solid #ddd; box-shadow: 0 0 8px rgba(0,0,0,0.06); }
+  .page-section.active-section { display: block; }
+
+  /* ===== CLASSIC HEADER (SATTA-KING-FAST STYLE) ===== */
+  .common-header { width: 100%; max-width: 980px; background-color: #ffffff; border-left: 1px solid #ddd; border-right: 1px solid #ddd; }
+  .scroll-text { width: 100%; overflow: hidden; padding: 5px 0; background-color: #222222; border-bottom: 1px solid #333; }
+  .scroll-content { display: inline-block; white-space: nowrap; animation: scrollLeft 35s linear infinite; color: #f5f5f5; font-size: 13px; font-weight: bold; letter-spacing: 0.3px; padding-left: 100%; }
+  @keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  .yellow-banner {
+    background-color: #ffffff;
+    width: 100%;
+    padding: 14px 12px 10px 12px;
+    text-align: center;
+    border-bottom: 2px solid var(--theme-color);
+  }
+  .banner-text { margin: 0; }
+  .banner-text span {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: var(--theme-dark);
+    font-family: 'Arial Black', Impact, Arial, sans-serif;
+    font-size: clamp(22px, 5vw, 34px);
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    line-height: 1.15;
+    text-transform: uppercase;
+  }
+
+  .time-section {
+    width: 100%;
+    background-color: #fafafa;
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid var(--skf-border);
+  }
+  .live-time {
+    color: #c62828;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+  .main-heading {
+    color: #222222;
+    font-size: clamp(14px, 3vw, 18px);
+    font-weight: bold;
+    line-height: 1.3;
+    margin: 0;
+  }
+  .main-heading .king-text { display: block; margin-top: 2px; }
+
+  /* ===== HOME CONTENT ===== */
+  .home-content { width: 100%; background-color: #ffffff; }
+
+  /* ===== LIVE DISPLAY BOX (SKF COMPACT HIGH-CONTRAST STYLE) ===== */
+  .live-display-wrapper { width: 100%; padding: 10px; background-color: #ffffff; display: flex; flex-direction: column; gap: 8px; }
+  .live-display-box-black {
+    width: 100%;
+    background-color: #111111;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    padding: 14px 12px;
+    text-align: center;
+  }
+  .game-title-black {
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--skf-amber);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin: 0 0 8px 0;
+  }
+  .result-number-black {
+    font-size: 38px;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1;
+    margin: 0;
+  }
+  .live-display-box-yellow {
+    width: 100%;
+    background-color: var(--theme-light);
+    border: 1px solid var(--theme-color);
+    border-top: 4px solid var(--theme-color);
+    border-radius: 4px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+  .game-title-yellow {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--theme-dark);
+    text-transform: uppercase;
+    margin: 0 0 2px 0;
+  }
+  .game-time {
+    font-size: 12px;
+    font-weight: bold;
+    color: #444444;
+    margin: 0 0 8px 0;
+  }
+  .result-row { display: flex; justify-content: center; align-items: center; gap: 14px; }
+  .result-number-yellow { font-size: 24px; font-weight: 900; color: #111111; min-width: 44px; }
+  .arrow-box {
+    width: 26px;
+    height: 26px;
+    background-color: var(--theme-color);
+    border-radius: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .arrow-box svg { width: 16px; height: 16px; fill: #ffffff; }
+  .live-display-box-black .sun-container, .live-display-box-yellow .sun-container { display: flex; justify-content: center; align-items: center; margin: 0 auto; }
+  .live-display-box-black .sun-container { width: 52px; height: 52px; }
+  .live-display-box-yellow .sun-container { width: 34px; height: 34px; }
+
+  /* ===== KHAIWAL CARDS (CLASSIC BORDERED BOX STYLE) ===== */
+  .boxes-wrapper { width: 100%; background-color: #ffffff; display: flex; flex-direction: column; align-items: center; padding: 6px 10px 12px 10px; }
+  .khaiwal-wrapper { width: 100%; display: flex; justify-content: center; padding: 4px 0; }
+  .khaiwal-card {
+    background: #fffdf5;
+    width: 100%;
+    border-radius: 4px;
+    padding: 16px 14px;
+    text-align: center;
+    color: #111111;
+    border: 2px dashed var(--theme-color);
+    transition: all 0.2s ease;
+  }
+  .khaiwal-card.hidden-card { display: none; }
+  .top-tagline { font-size: 13px; font-weight: bold; color: #c62828; margin: 0 0 6px 0; text-transform: uppercase; }
+  .main-title-container { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 10px; }
+  .red-ring { width: 10px; height: 10px; border: 2px solid #c62828; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .main-title { font-size: 20px; font-weight: 900; color: #111111; margin: 0; }
+  .card-number-badge { display: none !important; }
+  .chart-container { width: 100%; max-width: 480px; margin: 0 auto 10px auto; text-align: center; }
+  .chart-row { display: flex; justify-content: center; align-items: center; font-size: 14px; font-weight: bold; margin-bottom: 4px; padding: 2px 4px; color: #222222; border-bottom: 1px dotted #e0e0e0; }
+  .market-name { display: flex; align-items: center; gap: 4px; flex-shrink: 0; text-align: right; min-width: 120px; justify-content: flex-end; font-size: 14px; }
+  .dots-line { flex: 0 1 auto; min-width: 24px; max-width: 45px; border-bottom: 1px dotted #777777; margin: 0 8px; }
+  .market-time { white-space: nowrap; font-size: 13px; flex-shrink: 0; min-width: 65px; text-align: left; color: var(--theme-dark); }
+  .rates-text { font-size: 14px; font-weight: bold; margin: 8px 0 6px 0; color: #b71c1c; }
+  .trust-text { font-size: 13px; font-weight: normal; line-height: 1.4; margin-bottom: 12px; color: #333333; }
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1b9e4b;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    padding: 8px 20px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  .ws-icon { width: 22px; height: 22px; fill: #ffffff; margin-right: 8px; flex-shrink: 0; }
+  .btn-text-box { text-align: left; display: flex; flex-direction: column; }
+  .btn-title { font-size: 15px; line-height: 1.1; font-weight: 800; }
+  .btn-subtitle { font-size: 11px; line-height: 1.2; opacity: 0.9; }
+  .whatsapp-btn:hover { background-color: #147a39; }
+  .card-gap { padding-top: 4px; padding-bottom: 4px; }
+  .khaiwal-card.card-style-1 { border-color: var(--theme-color); }
+  .khaiwal-card.card-style-2 { border-color: #d84315; }
+  .khaiwal-card.card-style-3 { border-color: #1565c0; }
+  .khaiwal-card.card-style-4 { border-color: #2e7d32; }
+  .khaiwal-card.card-style-5 { border-color: #6a1b9a; }
+  .khaiwal-card.card-style-6 { border-color: #00838f; }
+
+  /* ===== CLASSIC DAILY RESULTS TABLE (SATTA-KING-FAST STYLE) ===== */
+  .sun-table-wrapper { width: 100%; padding: 6px 10px 14px 10px; background-color: #ffffff; }
+  .sun-table-inner { width: 100%; border: 1px solid #bdbdbd; background-color: #fff; }
+  .sun-table-header {
+    display: flex;
+    background-color: var(--skf-dark-header);
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: center;
+    border-bottom: 2px solid var(--theme-color);
+  }
+  .sun-header-cell { padding: 9px 6px; flex: 1; display: flex; justify-content: center; align-items: center; text-align: center; }
+  .sun-header-cell:first-child { flex: 1.4; }
+  .sun-header-cell:not(:last-child) { border-right: 1px solid #3a3a3a; }
+  .sun-table-row { display: flex; border-bottom: 1px solid #d5d5d5; background-color: #ffffff; }
+  .sun-table-row:nth-child(even) { background-color: var(--skf-row-alt); }
+  .sun-table-row:last-child { border-bottom: none; }
+  .sun-col-left {
+    flex: 1.4;
+    background-color: transparent;
+    padding: 8px 10px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid #d5d5d5;
+    min-width: 0;
+  }
+  .sun-col-middle {
+    flex: 1;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #d5d5d5;
+  }
+  .sun-col-right {
+    flex: 1;
+    font-size: 18px;
+    font-weight: 900;
+    color: var(--theme-dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .sun-title-text { font-size: 15px !important; font-weight: 800; color: #111111; text-transform: uppercase; line-height: 1.2; }
+  .sun-time-text { font-size: 11px !important; font-weight: bold; color: var(--skf-muted); margin-top: 2px; }
+  .sun-animation-container { width: 32px; height: 32px; display: flex; justify-content: center; align-items: center; }
+  .star-svg { width: 100%; height: 100%; }
+  .star-polygon-blink { animation: blinkStar 0.7s infinite; }
+  .star-text-blink { animation: blinkText 0.7s infinite; font-weight: 900; font-size: 30px; }
+  @keyframes blinkStar { 0%, 100% { fill: var(--theme-color); stroke: var(--theme-color); } 50% { fill: #c62828; stroke: #c62828; } }
+  @keyframes blinkText { 0%, 100% { fill: #ffffff; } 50% { fill: #ffeb3b; } }
+
+  @media (max-width: 480px) {
+    .sun-table-wrapper { padding: 4px 6px 10px 6px; }
+    .sun-header-cell { font-size: 11px; padding: 7px 3px; }
+    .sun-title-text { font-size: 13px !important; }
+    .sun-time-text { font-size: 10px !important; }
+    .sun-col-middle, .sun-col-right { font-size: 16px; }
+    .sun-animation-container { width: 28px; height: 28px; }
+  }
+
+  /* ===== CLASSIC RECORD CHART SECTION ===== */
+  .chart-box { width: 100%; background-color: #ffffff; border-top: 2px solid var(--theme-color); margin-top: 4px; }
+  .top-header { background: var(--skf-dark-header); padding: 11px 10px; text-align: center; border-bottom: 2px solid var(--theme-color); }
+  .top-header h1 { color: #ffffff; font-size: 16px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
+  .selector-row { padding: 8px 10px; display: flex; background-color: #f0f0f0; border-bottom: 1px solid #cccccc; justify-content: space-between; gap: 6px; }
+  .game-box { width: 58%; }
+  .year-box { width: 24%; }
+  .btn-box { width: 18%; }
+  .custom-select {
+    width: 100%;
+    height: 30px;
+    border: 1px solid #999999;
+    border-radius: 3px;
+    padding-left: 6px;
+    padding-right: 18px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #000000;
+    background-color: #ffffff;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'></polyline></svg>");
+    background-repeat: no-repeat;
+    background-position: calc(100% - 5px) center;
+  }
+  .check-btn {
+    width: 100%;
+    height: 30px;
+    background-color: var(--theme-color);
+    border: 1px solid var(--theme-dark);
+    border-radius: 3px;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+  }
+  .bottom-header { background: var(--theme-light); padding: 9px 10px; text-align: center; border-bottom: 1px solid #cccccc; }
+  .bottom-header h2 { color: var(--theme-dark); font-size: 14px; font-weight: bold; text-transform: uppercase; }
+  .table-container { width: 100%; overflow-x: auto; background-color: #ffffff; -webkit-overflow-scrolling: touch; }
+  .result-table { width: 100%; border-collapse: collapse; font-size: 12px; text-align: center; table-layout: fixed; min-width: 1100px; }
+  .result-table th, .result-table td { border: 1px solid #cccccc; padding: 6px 3px; font-weight: bold; color: #111111; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .result-table th { background: var(--skf-dark-header); color: #ffffff; font-size: 11px; text-transform: uppercase; }
+  .result-table tr:nth-child(even) td { background-color: #f9f9f9; }
+  .result-table td:first-child, .result-table th:first-child { position: sticky; left: 0; z-index: 2; border-right: 1px solid #999999; width: 64px; }
+  .date-cell { background-color: #e8f5e9 !important; color: #000000 !important; font-size: 12px; }
+  .result-cell { font-size: 13px; }
+  .result-table th.highlight-col { background-color: var(--theme-color) !important; color: #ffffff !important; }
+  .result-table td.highlight-col { background-color: #fffde7 !important; }
+
+  /* ===== YEARLY CHARTS PAGE ===== */
+  .charts-banner { background-color: var(--skf-dark-header); width: 100%; padding: 12px 10px; text-align: center; border-bottom: 3px solid var(--theme-color); }
+  .charts-banner .banner-text-charts { color: #ffffff; font-size: 18px; font-weight: bold; letter-spacing: 1px; margin: 0; text-transform: uppercase; }
+  .yearly-charts-wrapper { width: 100%; background: #ffffff; padding: 10px; }
+  .year-group { width: 100%; margin-bottom: 16px; border: 1px solid #cccccc; }
+  .year-group .year-label { background: var(--theme-color); color: #ffffff; font-size: 16px; font-weight: bold; padding: 9px 10px; text-align: center; text-transform: uppercase; }
+  .year-group .charts-list { padding: 10px; background-color: #ffffff; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+  .chart-card-box { background: #f9f9f9; border: 1px solid #cccccc; border-left: 4px solid var(--theme-color); border-radius: 3px; padding: 10px; text-align: left; text-decoration: none; display: block; cursor: pointer; }
+  .chart-card-box:hover { background: var(--theme-light); }
+  .chart-card-box p { color: #111111; font-size: 13px; font-weight: bold; text-transform: uppercase; margin: 0; }
+  .chart-view { display: none; padding: 10px; background-color: #ffffff; }
+  .chart-view.active { display: block; }
+  .back-btn { background: #333333; color: #ffffff; border: none; border-radius: 3px; padding: 8px 14px; font-size: 13px; font-weight: bold; cursor: pointer; margin-bottom: 10px; width: 100%; text-align: center; }
+  .chart-card-full { background: #ffffff; border: 1px solid #cccccc; overflow: hidden; }
+  .header-banner { background: var(--skf-dark-header); color: #ffffff; text-align: center; font-weight: bold; font-size: 15px; padding: 10px; text-transform: uppercase; border-bottom: 2px solid var(--theme-color); }
+  .chart-scroll { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; background: #ffffff; }
+  .chart-scroll table { border-collapse: collapse; width: 100%; min-width: 760px; text-align: center; }
+  .chart-scroll tr.month-row th { background-color: var(--theme-color); color: #ffffff; font-weight: bold; font-size: 12px; padding: 7px 3px; border: 1px solid #bbbbbb; text-transform: uppercase; }
+  .chart-scroll th, .chart-scroll td { border: 1px solid #dddddd; padding: 6px 3px; height: 32px; vertical-align: middle; font-size: 12px; font-weight: bold; }
+  .chart-scroll th.date-header, .chart-scroll td.date-col { color: #000000; width: 52px; position: sticky; left: 0; background-color: #e8f5e9; z-index: 6; border-right: 1px solid #999999; }
+  .chart-scroll tr:nth-child(even) td { background-color: #f9f9f9; }
+
+  /* ===== LOGIN SECTION ===== */
+  .simple-login-page { background: #ffffff; width: 100%; padding: 36px 20px 44px 20px; text-align: center; }
+  .simple-login-form { max-width: 340px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; background: #f9f9f9; border: 1px solid #cccccc; padding: 24px 20px; border-radius: 4px; }
+  .simple-login-group { width: 100%; text-align: left; }
+  .simple-login-group label { display: block; color: #222222; font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+  .simple-login-group input { width: 100%; padding: 9px 12px; border: 1px solid #bbbbbb; border-radius: 3px; font-size: 14px; background: #ffffff; color: #000000; outline: none; }
+  .simple-login-group input:focus { border-color: var(--theme-color); }
+  .simple-login-btn { width: 100%; background-color: var(--theme-color); color: #ffffff; border: none; border-radius: 3px; padding: 10px 20px; font-size: 15px; font-weight: bold; cursor: pointer; margin-top: 6px; text-transform: uppercase; }
+  .simple-login-btn:hover { background-color: var(--theme-dark); }
+  .simple-login-error { color: #c62828; font-size: 13px; margin-top: 6px; display: none; }
+
+  /* ===== ADMIN PANEL (PRESERVED DARK CONTROL UI) ===== */
+  .admin-container { padding: 16px 12px; background: #141414; display: flex; flex-direction: column; align-items: center; }
+  .admin-box { background: #1e1e1e; padding: 18px; border-radius: 6px; max-width: 520px; width: 100%; border: 1px solid #444; border-top: 3px solid var(--theme-color); margin-bottom: 16px; }
+  .admin-box h2 { color: #ffffff; text-align: center; margin-bottom: 12px; font-size: 18px; }
+  .admin-box label { display: block; margin-top: 10px; font-weight: bold; color: #81c784; font-size: 12px; }
+  .admin-box select, .admin-box input, .admin-box button { width: 100%; padding: 9px; margin-top: 5px; border-radius: 4px; border: 1px solid #444; font-size: 13px; }
+  .admin-box select, .admin-box input { background-color: #2b2b2b; color: #fff; outline: none; }
+  .admin-box button { background-color: var(--theme-color); color: #fff; font-weight: bold; cursor: pointer; margin-top: 12px; border: none; }
+  .admin-box button:hover { filter: brightness(1.08); }
+  .row-group { display: flex; gap: 8px; }
+  .row-group > div { flex: 1; }
+  .clear-btn { background-color: #c62828 !important; color: #fff !important; }
+  .success-msg { color: #00e676; text-align: center; margin-top: 8px; font-weight: bold; font-size: 13px; display: none; }
+  .live-status-badge { background: #262626; border: 1px solid #444; border-radius: 4px; padding: 8px; text-align: center; margin-bottom: 10px; color: #fff; font-size: 13px; }
+  .live-status-badge strong { color: #ffbe00; }
+  .card-item, .game-item, .year-item { background: #262626; padding: 10px; border-radius: 4px; margin-bottom: 8px; border-left: 3px solid var(--theme-color); }
+  .card-header, .game-header, .year-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .card-num, .game-name-display, .year-display { color: #ffbe00; font-weight: bold; font-size: 13px; }
+  .toggle-btn { width: auto !important; margin: 0 !important; padding: 4px 10px !important; font-size: 11px !important; }
+  .active-toggle { background: #2e7d32 !important; color: #fff !important; }
+  .inactive-toggle { background: #c62828 !important; color: #fff !important; }
+  .delete-btn, .delete-year-btn { width: auto !important; margin: 0 !important; background: #c62828 !important; color: #fff !important; padding: 4px 10px !important; font-size: 11px !important; }
+  .add-game-area, .add-year-area { background: #262626; padding: 12px; border-radius: 4px; border: 1px dashed #666; margin-bottom: 12px; }
+  #admin-sec { display: none; }
+  #admin-sec.active-section { display: block; }
+  .status-badge { background: #1a3a1a; border: 1px solid #2e7d32; border-radius: 4px; padding: 8px 12px; margin-bottom: 10px; color: #a5d6a7; font-size: 12px; text-align: center; }
+  .color-presets { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+  .color-dot { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #fff; cursor: pointer; }
+  .festival-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 8px; margin-bottom: 10px; }
+  .fest-btn { background: #262626 !important; color: #fff !important; border: 1px solid #444 !important; padding: 8px 6px !important; margin-top: 0 !important; font-size: 12px !important; }
+  .fest-btn.active-fest { border: 2px solid #00e5ff !important; background: #0d2b33 !important; color: #00e5ff !important; }
+</style>
+
+<!-- ===== FIREBASE SDK (AUTH + REALTIME DATABASE) ===== -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "TAAZA KHABAR 247",
+  "inLanguage": "hi-IN",
+  "description": "Live updates aur record chart: Bombay 32, Lucknow Shahar, Delhi Bazar, MP City, Shri Ganesh, Shimla Super, Faridabad, Jaisalmer New, Ghaziabad, Dharavi, Gali aur Disawer."
+}
+</script>
+</head>
+<body>
+<div id="festivalParticlesContainer"></div>
+
+<!-- ===== NAVIGATION BAR ===== -->
+<div class="nav-container">
+  <button class="nav-btn active" onclick="switchTab(this, 'home-sec')">Home</button>
+  <button class="nav-btn" onclick="switchTab(this, 'charts-sec')">Charts</button>
+  <button class="nav-btn" onclick="switchTab(this, 'contact-sec')">Contact</button>
+  <button class="nav-btn" id="adminNavBtn" onclick="openAdminLogin()">Login</button>
+</div>
+
+<div id="festivalGreetingBar"></div>
+
+<!-- ===== COMMON HEADER ===== -->
+<div class="common-header">
+  <div class="scroll-text">
+    <div class="scroll-content">
+      TAAZA KHABAR 247 par dekhein Bombay 32 (1:40 PM), Lucknow Shahar (2:40 PM), Delhi Bazar (3:15 PM), MP City (3:40 PM), Shri Ganesh (4:40 PM), Shimla Super (5:30 PM), Faridabad (6:10 PM), Jaisalmer New (7:35 PM), Ghaziabad (9:50 PM), Dharavi (10:35 PM), Gali (11:50 PM) aur Disawer (5:15 AM) ke live updates aur record charts. Yeh website sirf informational record purposes ke liye hai. &nbsp;&nbsp;•&nbsp;&nbsp;
+      TAAZA KHABAR 247 par dekhein Bombay 32 (1:40 PM), Lucknow Shahar (2:40 PM), Delhi Bazar (3:15 PM), MP City (3:40 PM), Shri Ganesh (4:40 PM), Shimla Super (5:30 PM), Faridabad (6:10 PM), Jaisalmer New (7:35 PM), Ghaziabad (9:50 PM), Dharavi (10:35 PM), Gali (11:50 PM) aur Disawer (5:15 AM) ke live updates aur record charts. Yeh website sirf informational record purposes ke liye hai.
+    </div>
+  </div>
+  <div class="yellow-banner">
+    <h1 class="banner-text"><span>TAAZA KHABAR 247</span></h1>
+  </div>
+  <div class="time-section">
+    <div id="timeDisplay" class="live-time">Loading Time...</div>
+    <h2 class="main-heading">
+      हा भाई यही आती हे सबसे पहले खबर रूको और देखो
+      <span class="king-text"></span>
+    </h2>
+  </div>
+</div>
+
+<!-- ===== HOME SECTION ===== -->
+<div id="home-sec" class="page-section active-section">
+  <div class="home-content">
+    <div class="live-display-wrapper">
+      <div class="live-display-box-black">
+        <div class="game-title-black" id="display-name-black">LOADING...</div>
+        <div id="today-result-container-black"></div>
+      </div>
+      <div class="live-display-box-yellow">
+        <div class="game-title-yellow" id="display-name-yellow">LOADING...</div>
+        <div class="game-time" id="display-time-yellow">--:-- --</div>
+        <div class="result-row">
+          <div class="result-number-yellow" id="yesterday-result-yellow">--</div>
+          <div class="arrow-box">
+            <svg viewBox="0 0 24 24"><path d="M5 13h11.86l-5.43 5.43 1.42 1.42L21.14 12l-8.29-8.29-1.42 1.42L16.86 11H5v2z"/></svg>
+          </div>
+          <div id="today-result-container-yellow"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="boxes-wrapper" id="boxesWrapper"></div>
+
+    <div class="sun-table-wrapper">
+      <div class="sun-table-inner" id="sunTableInner">
+        <div class="sun-table-header">
+          <div class="sun-header-cell">सट्टा का नाम</div>
+          <div class="sun-header-cell">कल आया था</div>
+          <div class="sun-header-cell">आज का Result</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-box">
+      <div class="top-header"><h1 id="main-title">SATTA RECORD CHART 2026</h1></div>
+      <div class="selector-row">
+        <div class="game-box"><select class="custom-select" id="gameSelect" onchange="renderMonthlyChart(true)"></select></div>
+        <div class="year-box"><select class="custom-select" id="yearChartSelect" onchange="renderMonthlyChart()"></select></div>
+        <div class="btn-box"><button class="check-btn" id="checkChartBtn">Check</button></div>
+      </div>
+      <div class="bottom-header"><h2 id="month-header">RESULT CHART</h2></div>
+      <div class="table-container">
+        <table class="result-table">
+          <thead id="chartTableHead"><tr><th>DATE</th></tr></thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CHARTS SECTION ===== -->
+<div id="charts-sec" class="page-section">
+  <div class="charts-banner"><h1 class="banner-text-charts" id="yearlyChartBanner">Yearly Charts</h1></div>
+  <div class="yearly-charts-wrapper" id="yearlyChartsWrapper"></div>
+  <div id="chartViewsContainer"></div>
+</div>
+
+<!-- ===== CONTACT SECTION ===== -->
+<div id="contact-sec" class="page-section">
+  <div style="padding:36px 20px;text-align:center;background:#fff;color:#333;max-width:600px;margin:20px auto;border:1px solid #ddd;border-radius:4px;">
+    <h2 style="color:#000;margin-bottom:10px;font-size:20px;">TAAZA KHABAR 247 — Live Updates &amp; Charts</h2>
+    <p style="color:#444;line-height:1.5;font-size:14px;margin-bottom:20px;">Daily live updates, pichhle record charts aur sabhi markets ki seedhi khabar ek hi jagah. Abhi visit karein!</p>
+    <a href="#" target="_blank" id="contactSupportWaBtn" class="whatsapp-btn" style="text-decoration:none;">
+      <svg class="ws-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.963C16.528 1.981 14.062.96 11.445.96c-5.438 0-9.861 4.37-9.865 9.801-.001 1.736.46 3.431 1.336 4.927L1.87 20.845l5.377-1.411zm12.422-5.143c-.32-.16-1.894-.935-2.188-1.042-.294-.107-.507-.16-.721.16-.214.32-.828 1.042-1.014 1.255-.187.213-.374.24-.694.08-.32-.16-1.352-.499-2.577-1.592-.953-.85-1.597-1.9-1.784-2.22-.187-.32-.02-.493.14-.652.145-.143.32-.374.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.721-1.734-.987-2.375-.26-.625-.526-.54-.721-.55-.187-.01-.4-.01-.614-.01-.214 0-.56.08-.854.4-.294.32-1.121 1.1-1.121 2.68 0 1.58 1.148 3.107 1.308 3.32.16.213 2.26 3.45 5.476 4.837.765.33 1.363.528 1.83.677.768.244 1.467.21 2.021.127.618-.093 1.894-.774 2.16-1.48.267-.707.267-1.314.187-1.44-.08-.126-.294-.213-.614-.373z"/></svg>
+      <div class="btn-text-box"><span class="btn-title">Support</span><span class="btn-subtitle">WhatsApp par baat karein</span></div>
+    </a>
+  </div>
+</div>
+
+<!-- ===== LOGIN SECTION ===== -->
+<div id="login-sec" class="page-section">
+  <div class="simple-login-page">
+    <div class="simple-login-form">
+      <div class="simple-login-group"><label for="loginEmail">Username</label><input type="email" id="loginEmail" placeholder=""></div>
+      <div class="simple-login-group"><label for="loginPassword">Password</label><input type="password" id="loginPassword" placeholder=""></div>
+      <button class="simple-login-btn" id="loginSubmitBtn" onclick="login()">Login</button>
+      <div id="loginError" class="simple-login-error">Galat Username ya Password!</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ADMIN SECTION ===== -->
+<div id="admin-sec" class="page-section">
+  <div class="admin-container">
+    <div class="admin-box">
+      <h2>⚙️ ADMIN CONTROL PANEL</h2>
+      <div class="status-badge" id="firebaseStatusBadge">🟡 <strong>Firebase Mode:</strong> Config set karne ke baad sabhi updates live sabhi users ko dikhenge.</div>
+      <button onclick="logoutAdmin()" style="background-color:#444; color:#fff; margin-top:5px;">🚪 Logout Admin</button>
+    </div>
+
+    <div class="admin-box">
+      <h2>🎨 THEME & INDIAN FESTIVAL SETUP</h2>
+      <label>🎉 1. रेडीमेड त्योहार थीम चुनें:</label>
+      <div class="festival-grid" id="festivalPresetGrid">
+        <button type="button" class="fest-btn" data-fest="normal" onclick="applyFestivalPreset('normal')">🟢 Normal / Default</button>
+        <button type="button" class="fest-btn" data-fest="christmas" onclick="applyFestivalPreset('christmas')">🎄 Christmas</button>
+        <button type="button" class="fest-btn" data-fest="diwali" onclick="applyFestivalPreset('diwali')">🪔 Diwali</button>
+        <button type="button" class="fest-btn" data-fest="holi" onclick="applyFestivalPreset('holi')">🎨 Holi</button>
+        <button type="button" class="fest-btn" data-fest="sankranti" onclick="applyFestivalPreset('sankranti')">🪁 Makar Sankranti</button>
+        <button type="button" class="fest-btn" data-fest="tricolor" onclick="applyFestivalPreset('tricolor')">🇮🇳 15 Aug / 26 Jan</button>
+        <button type="button" class="fest-btn" data-fest="navratri" onclick="applyFestivalPreset('navratri')">🌺 Navratri</button>
+        <button type="button" class="fest-btn" data-fest="eid" onclick="applyFestivalPreset('eid')">🌙 Eid Mubarak</button>
+        <button type="button" class="fest-btn" data-fest="newyear" onclick="applyFestivalPreset('newyear')">🎆 Happy New Year</button>
+        <button type="button" class="fest-btn" data-fest="rakhi" onclick="applyFestivalPreset('rakhi')">🧵 Raksha Bandhan</button>
+      </div>
+      <label>✨ 2. स्क्रीन पर गिरने वाले Elements:</label>
+      <select id="festivalElementSelect" onchange="previewFestivalSettings()">
+        <option value="none">❌ कोई Element नहीं (Off)</option>
+        <option value="christmas">❄️🎄🎅 Christmas Snow, Trees & Santa</option>
+        <option value="diwali">🪔✨🎆 Diwali Diyas & Sparkles</option>
+        <option value="holi">🎨🌸💦 Holi Colors & Splashes</option>
+        <option value="sankranti">🪁🔥🌞 Kites & Lohri Fire</option>
+        <option value="tricolor">🇮🇳🧡🤍💚 Tricolor & Flowers</option>
+        <option value="navratri">🌺🪔✨ Flowers & Diyas</option>
+        <option value="eid">🌙⭐✨ Crescent Moon & Stars</option>
+        <option value="newyear">🎆🎉🥂 Fireworks & Confetti</option>
+        <option value="rakhi">🧵❤️✨ Rakhi & Hearts</option>
+        <option value="hearts">❤️🌹💖 Red Hearts & Roses</option>
+        <option value="gold">🪙💰👑 Gold Coins & Crowns</option>
+      </select>
+      <div class="row-group">
+        <div>
+          <label>मात्रा:</label>
+          <select id="festivalDensitySelect" onchange="previewFestivalSettings()">
+            <option value="low">कम (12)</option>
+            <option value="medium" selected>मीडियम (22)</option>
+            <option value="high">ज़्यादा (35)</option>
+          </select>
+        </div>
+        <div>
+          <label>बधाई पट्टी:</label>
+          <select id="festivalBannerToggle" onchange="previewFestivalSettings()">
+            <option value="on">✅ दिखाएं</option>
+            <option value="off">❌ छुपाएं</option>
+          </select>
+        </div>
+      </div>
+      <label>📢 बधाई का मैसेज:</label>
+      <input type="text" id="festivalGreetingInput" placeholder="जैसे: 🎄 Merry Christmas!" oninput="previewFestivalSettings()">
+      <label>🖌️ 3. थीम का रंग:</label>
+      <div class="row-group" style="align-items: center;">
+        <div><input type="text" id="themeColorHexInput" value="#007A3D" oninput="syncColorPickerFromHex()"></div>
+        <div><input type="color" id="themeColorPicker" value="#007A3D" style="height:38px; padding:2px;" oninput="syncHexFromColorPicker()"></div>
+      </div>
+      <div class="color-presets">
+        <div class="color-dot" style="background:#007A3D;" onclick="selectPresetColor('#007A3D')"></div>
+        <div class="color-dot" style="background:#00C853;" onclick="selectPresetColor('#00C853')"></div>
+        <div class="color-dot" style="background:#1565C0;" onclick="selectPresetColor('#1565C0')"></div>
+        <div class="color-dot" style="background:#C62828;" onclick="selectPresetColor('#C62828')"></div>
+        <div class="color-dot" style="background:#FF9100;" onclick="selectPresetColor('#FF9100')"></div>
+        <div class="color-dot" style="background:#6A1B9A;" onclick="selectPresetColor('#6A1B9A')"></div>
+      </div>
+      <button onclick="saveThemeColor()">💾 थीम और फेस्टिवल सेव करें</button>
+      <div id="themeColorSuccess" class="success-msg">✅ थीम सेव हो गई!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>☀️ 0. LIVE BOX CONTROL</h2>
+      <div class="live-status-badge">अभी Live Box में चल रही गेम: <strong id="currentLiveBoxGameLabel">दिसावर</strong></div>
+      <label for="liveBoxGameSelect">अगली आने वाली गेम चुनें:</label>
+      <select id="liveBoxGameSelect"></select>
+      <button onclick="setLiveBoxGame()">⚡ इसे Live Box में लगाएं</button>
+      <button onclick="clearSelectedGameTodayResult()" style="background-color:#e65100;">🔄 आज का Result हटाएं (WAIT Sun लाएं)</button>
+      <div id="liveBoxSuccess" class="success-msg">✅ Live Box अपडेट हो गया!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>1. 🚀 डेली रिजल्ट डालें (Auto-Sync)</h2>
+      <label for="gameSelectAdmin">गेम चुनें:</label>
+      <select id="gameSelectAdmin"></select>
+      <div class="row-group">
+        <div><label for="todayResult">आज का रिजल्ट:</label><input type="text" id="todayResult" placeholder="उदा: 45"></div>
+        <div><label for="yesterdayResult">कल का रिजल्ट:</label><input type="text" id="yesterdayResult" placeholder="उदा: 99"></div>
+      </div>
+      <button onclick="saveDailyResultAutoSync()">✅ Auto-Sync सेव करें</button>
+      <button onclick="startNewDayShift()" style="background-color:#ef6c00;">🌅 नया दिन शुरू करें</button>
+      <div id="dailySuccess" class="success-msg">✅ रिजल्ट अपडेट हो गया!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>2. 📅 मंथली चार्ट (Manual)</h2>
+      <label for="chartGameSelect">गेम चुनें:</label><select id="chartGameSelect"></select>
+      <label for="chartYearSelect">साल:</label><select id="chartYearSelect"></select>
+      <div class="row-group">
+        <div><label for="chartDate">तारीख:</label><input type="number" id="chartDate" min="1" max="31" placeholder="1-31"></div>
+        <div><label for="chartNumber">रिजल्ट:</label><input type="text" id="chartNumber" placeholder="उदा: 26"></div>
+      </div>
+      <button onclick="saveChartResult()">चार्ट अपडेट करें</button>
+      <div id="chartSuccess" class="success-msg">✅ चार्ट अपडेट हो गया!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>3. 🆕 ईयरली चार्ट (Manual)</h2>
+      <label for="yearlyGameSelect">गेम चुनें:</label><select id="yearlyGameSelect"></select>
+      <div class="row-group">
+        <div>
+          <label for="yearlyMonth">महीना:</label>
+          <select id="yearlyMonth">
+            <option value="0">जनवरी</option><option value="1">फरवरी</option><option value="2">मार्च</option>
+            <option value="3">अप्रैल</option><option value="4">मई</option><option value="5">जून</option>
+            <option value="6">जुलाई</option><option value="7">अगस्त</option><option value="8">सितम्बर</option>
+            <option value="9">अक्टूबर</option><option value="10">नवम्बर</option><option value="11">दिसम्बर</option>
+          </select>
+        </div>
+        <div><label for="yearlyDate">तारीख:</label><input type="number" id="yearlyDate" min="1" max="31" placeholder="1-31"></div>
+      </div>
+      <div class="row-group">
+        <div><label for="yearlyYearSelect">साल:</label><select id="yearlyYearSelect"></select></div>
+        <div><label for="yearlyNumber">रिजल्ट:</label><input type="text" id="yearlyNumber" placeholder="उदा: 26"></div>
+      </div>
+      <button onclick="saveYearlyChartResult()">ईयरली चार्ट अपडेट करें</button>
+      <div id="yearlySuccess" class="success-msg">✅ ईयरली चार्ट अपडेट हो गया!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>4. 🃏 KHAIWAL CARD MANAGER</h2>
+      <div style="display:flex; gap:8px; margin-bottom:10px;">
+        <input type="number" id="cardCount" min="1" max="6" value="1" style="flex:2; margin-top:0;">
+        <button onclick="updateCardCount()" style="flex:1; margin-top:0;">Apply</button>
+      </div>
+      <div id="cardManagerList"></div>
+      <button onclick="saveCardSettings()">💾 सभी कार्ड सेव करें</button>
+      <div id="cardSuccess" class="success-msg">✅ कार्ड अपडेट हो गए!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>5. 🎮 GAME MANAGER</h2>
+      <div class="add-game-area">
+        <input type="text" id="newGameName" placeholder="गेम का नाम">
+        <div class="row-group">
+          <div><input type="text" id="newGameTime" placeholder="Result Time (6:30 PM)"></div>
+          <div><input type="text" id="newGameCardTime" placeholder="Card Time (6:15 pm)"></div>
+        </div>
+        <input type="text" id="newGameKey" placeholder="ऑटो Key" readonly style="background:#444;">
+        <button onclick="addNewGame()">➕ गेम जोड़ें</button>
+      </div>
+      <div id="gameManagerList"></div>
+      <button onclick="saveGameSettings()">💾 सभी गेम सेव करें</button>
+      <div id="gameSuccess" class="success-msg">✅ गेम सेव हो गए!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>6. 📅 YEARLY CHART MANAGER</h2>
+      <div class="add-year-area">
+        <input type="number" id="newYearInput" placeholder="जैसे: 2027" min="2020" max="2100">
+        <button onclick="addNewYear()">➕ साल जोड़ें</button>
+      </div>
+      <div id="yearlyChartManagerList"></div>
+      <button onclick="saveYearlyChartManagerSettings()">💾 सेव करें</button>
+      <div id="yearlyChartManagerSuccess" class="success-msg">✅ सेव हो गया!</div>
+    </div>
+
+    <div class="admin-box">
+      <h2>7. डेटा डिलीट / रीसेट कंट्रोल</h2>
+      <button class="clear-btn" style="background-color:#e65100 !important;" onclick="clearTodayTestData()">🧹 सिर्फ आज की तारीख (Daily + Month + Year) का टेस्ट डेटा हटाएं</button>
+      <button class="clear-btn" onclick="wipeAllChartAndDailyData()">🗑️ सारा डेटा बिल्कुल खाली करें (Daily + Month + Year)</button>
+      <button style="background-color:#37474f !important; color:#fff !important;" onclick="resetToDefaultData()">🔄 डिफ़ॉल्ट 2026 डेटा पर रीसेट करें</button>
+      <div id="resetSuccess" class="success-msg">✅ डेटा साफ हो गया!</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const firebaseConfig = {
+  apiKey: "AIzaSyCcurhU935o-FIunBEGcZDsAem76lLGUio",
+  authDomain: "taaza-khabar-247.firebaseapp.com",
+  databaseURL: "https://taaza-khabar-247-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "taaza-khabar-247",
+  storageBucket: "taaza-khabar-247.firebasestorage.app",
+  messagingSenderId: "379914505668",
+  appId: "1:379914505668:web:13b3d1671c35cf825f6891"
+};
+
+let fbApp = null, fbAuth = null, fbDb = null, isFirebaseReady = false;
+try {
+  if (typeof firebase !== 'undefined' && firebaseConfig.apiKey && firebaseConfig.apiKey !== "YOUR_API_KEY") {
+    fbApp = firebase.initializeApp(firebaseConfig);
+    fbAuth = firebase.auth();
+    fbDb = firebase.database();
+    isFirebaseReady = true;
+  }
+} catch (err) { console.error("Firebase init error:", err); }
+
+function escapeHTML(str) {
+  if (str === null || str === undefined) return '';
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+const STORAGE_KEY = "tk247_local_state_v25";
+
+const FESTIVAL_PRESETS = {
+  normal: { color: '#007A3D', element: 'none', density: 'medium', showBanner: 'off', greeting: '' },
+  christmas: { color: '#D50000', element: 'christmas', density: 'medium', showBanner: 'on', greeting: '🎄🎅 MERRY CHRISTMAS & HAPPY HOLIDAYS! ❄️🎁' },
+  diwali: { color: '#E65100', element: 'diwali', density: 'medium', showBanner: 'on', greeting: '🪔✨ शुभ दीपावली! हार्दिक शुभकामनाएं 🎆🪔' },
+  holi: { color: '#D81B60', element: 'holi', density: 'high', showBanner: 'on', greeting: '🎨🌸 होली मुबारक! हार्दिक शुभकामनाएं 💦🎨' },
+  sankranti: { color: '#EF6C00', element: 'sankranti', density: 'medium', showBanner: 'on', greeting: '🪁🔥 मकर संक्रांति और लोहड़ी की शुभकामनाएं! 🌞🪁' },
+  tricolor: { color: '#E65100', element: 'tricolor', density: 'medium', showBanner: 'on', greeting: '🇮🇳 जय हिन्द! स्वतंत्रता / गणतंत्र दिवस की शुभकामनाएं 🇮🇳' },
+  navratri: { color: '#C62828', element: 'navratri', density: 'medium', showBanner: 'on', greeting: '🌺🪔 शुभ नवरात्रि एवं विजयदशमी की शुभकामनाएं ✨🌺' },
+  eid: { color: '#007A3D', element: 'eid', density: 'medium', showBanner: 'on', greeting: '🌙⭐ ईद मुबारक! ✨🌙' },
+  newyear: { color: '#1565C0', element: 'newyear', density: 'high', showBanner: 'on', greeting: '🎆🎉 HAPPY NEW YEAR! 🥂✨' },
+  rakhi: { color: '#8E24AA', element: 'rakhi', density: 'medium', showBanner: 'on', greeting: '🧵❤️ रक्षाबंधन की हार्दिक शुभकामनाएं ✨🧵' }
+};
+
+const ELEMENT_EMOJIS = {
+  christmas: ['❄️', '🎄', '🎅', '🎁', '⛄', '✨'],
+  diwali: ['🪔', '✨', '🎆', '🎇', '🪙', '🌟'],
+  holi: ['🎨', '🌸', '💦', '🟣', '🟡', '🟢', '🔴'],
+  sankranti: ['🪁', '🔥', '🌞', '🌾', '✨'],
+  tricolor: ['🇮🇳', '🧡', '🤍', '💚', '🌼'],
+  navratri: ['🌺', '🪔', '✨', '🌸', '🔱'],
+  eid: ['🌙', '⭐', '✨', '🕌', '🌟'],
+  newyear: ['🎆', '🎉', '🎊', '✨', '🥂', '🌟'],
+  rakhi: ['🧵', '❤️', '✨', '🌸', '💖'],
+  hearts: ['❤️', '🌹', '💖', '💕', '✨'],
+  gold: ['🪙', '💰', '👑', '✨', '💎']
+};
+
+const defaultGames = [
+  { key: 'bombay32', name: 'बॉम्बे 32', time: '1:40 PM', cardTime: '1:20 pm', yesterday: '', today: '' },
+  { key: 'lucknowcity', name: 'लखनऊ शहर', time: '2:40 PM', cardTime: '2:20 pm', yesterday: '', today: '' },
+  { key: 'delhibazar', name: 'दिल्ली बाजार', time: '3:15 PM', cardTime: '2:55 pm', yesterday: '', today: '' },
+  { key: 'mpcity', name: 'Mp सिटी', time: '3:40 PM', cardTime: '3:30 pm', yesterday: '', today: '' },
+  { key: 'shriganesh', name: 'श्री गणेश', time: '4:40 PM', cardTime: '4:20 pm', yesterday: '', today: '' },
+  { key: 'shimlasuper', name: 'शिमला सुपर', time: '5:30 PM', cardTime: '5:20 pm', yesterday: '', today: '' },
+  { key: 'faridabad', name: 'फरीदाबाद', time: '6:10 PM', cardTime: '5:55 pm', yesterday: '', today: '' },
+  { key: 'jaisalmernew', name: 'जैसलमेर न्यू', time: '7:35 PM', cardTime: '7:20 pm', yesterday: '', today: '' },
+  { key: 'ghaziabad', name: 'गाजियाबाद', time: '9:50 PM', cardTime: '9:30 pm', yesterday: '', today: '' },
+  { key: 'dharavi', name: 'धारावी', time: '10:35 PM', cardTime: '10:30 pm', yesterday: '', today: '' },
+  { key: 'gali', name: 'गली', time: '11:50 PM', cardTime: '11:30 pm', yesterday: '', today: '' },
+  { key: 'disawer', name: 'दिसावर', time: '5:15 AM', cardTime: '1:30 am', yesterday: '', today: '' }
+];
+
+const currentSystemYear = String(new Date().getFullYear());
+const defaultYears = currentSystemYear === '2026' ? ['2026'] : [currentSystemYear, '2026'];
+
+const defaultCardSettings = {
+  count: 1,
+  cards: {
+    1: { name: "RAMAN BHAI KHAIWAL", whatsapp: "", visible: true },
+    2: { name: "RAJU BHAI KHAIWAL", whatsapp: "", visible: false },
+    3: { name: "SONU BHAI KHAIWAL", whatsapp: "", visible: false },
+    4: { name: "MONU BHAI KHAIWAL", whatsapp: "", visible: false },
+    5: { name: "TINKU BHAI KHAIWAL", whatsapp: "", visible: false },
+    6: { name: "BUNTY BHAI KHAIWAL", whatsapp: "", visible: false }
+  }
+};
+
+const disawerYearlyData = {
+  0: { 1:'-', 2:'65', 3:'63', 4:'44', 5:'88', 6:'18', 7:'61', 8:'06', 9:'95', 10:'24', 11:'05', 12:'33', 13:'51', 14:'05', 15:'56', 16:'42', 17:'54', 18:'97', 19:'65', 20:'68', 21:'02', 22:'82', 23:'07', 24:'81', 25:'36', 26:'94', 27:'10', 28:'89', 29:'51', 30:'56', 31:'82' },
+  1: { 1:'-', 2:'93', 3:'78', 4:'94', 5:'18', 6:'20', 7:'99', 8:'31', 9:'94', 10:'53', 11:'99', 12:'83', 13:'29', 14:'28', 15:'54', 16:'07', 17:'97', 18:'33', 19:'63', 20:'81', 21:'78', 22:'95', 23:'61', 24:'27', 25:'68', 26:'57', 27:'53' },
+  2: { 1:'-', 2:'68', 3:'49', 4:'19', 5:'54', 6:'36', 7:'38', 8:'45', 9:'65', 10:'49', 11:'09', 12:'25', 13:'03', 14:'95', 15:'39', 16:'28', 17:'47', 18:'82', 19:'50', 20:'12', 21:'16', 22:'70', 23:'27', 24:'66', 25:'13', 26:'92', 27:'26', 28:'40', 29:'93', 30:'23', 31:'81' },
+  3: { 1:'-', 2:'81', 3:'41', 4:'97', 5:'71', 6:'47', 7:'44', 8:'05', 9:'67', 10:'85', 11:'85', 12:'92', 13:'82', 14:'00', 15:'49', 16:'93', 17:'99', 18:'15', 19:'93', 20:'87', 21:'41', 22:'62', 23:'44', 24:'79', 25:'11', 26:'88', 27:'15', 28:'44', 29:'56' },
+  4: { 1:'-', 2:'79', 3:'00', 4:'27', 5:'06', 6:'03', 7:'84', 8:'06', 9:'19', 10:'62', 11:'10', 12:'08', 13:'46', 14:'76', 15:'74', 16:'73', 17:'76', 18:'88', 19:'39', 20:'74', 21:'96', 22:'71', 23:'16', 24:'97', 25:'73', 26:'09', 27:'83', 28:'64', 29:'53', 30:'71', 31:'36' },
+  5: { 1:'-', 2:'11', 3:'48', 4:'47', 5:'78', 6:'10', 7:'28', 8:'62', 9:'26', 10:'65', 11:'31', 12:'52', 13:'71', 14:'40', 15:'05', 16:'86', 17:'03', 18:'43', 19:'37', 20:'13', 21:'56', 22:'76', 23:'70', 24:'97', 25:'46', 26:'85', 27:'60', 28:'17', 29:'53', 30:'40' },
+  6: { 1:'-', 2:'24', 3:'39', 4:'91', 5:'23', 6:'06', 7:'19', 8:'53', 9:'02', 10:'26', 11:'53', 12:'26', 13:'66', 14:'73', 15:'16', 16:'28', 17:'32', 18:'85', 19:'16', 20:'83', 21:'73', 22:'05', 23:'20', 24:'69', 25:'89', 26:'65', 27:'06', 28:'75', 29:'16', 30:'67', 31:'05' },
+  7: { 1:'-', 2:'31', 3:'74', 4:'31', 5:'93', 6:'51', 7:'83', 8:'96', 9:'16', 10:'64', 11:'88', 12:'19', 13:'79', 14:'12', 15:'49', 16:'57', 17:'40', 18:'29', 19:'40', 20:'08', 21:'18', 22:'08', 23:'41', 24:'16', 25:'36', 26:'80', 27:'99', 28:'27', 29:'31', 30:'96', 31:'90' },
+  8: { 1:'-', 2:'69', 3:'57', 4:'95', 5:'59', 6:'78', 7:'67', 8:'92', 9:'54', 10:'93', 11:'40', 12:'46', 13:'02', 14:'35', 15:'89', 16:'31', 17:'90', 18:'49', 19:'35', 20:'32', 21:'01', 22:'73', 23:'35', 24:'26', 25:'86', 26:'48', 27:'81', 28:'49', 29:'43', 30:'25' },
+  9: { 1:'-', 2:'52', 3:'18', 4:'15', 5:'70', 6:'59', 7:'23', 8:'90', 9:'26', 10:'22', 11:'27', 12:'98', 13:'40', 14:'97', 15:'42', 16:'98', 17:'97', 18:'44', 19:'23', 20:'64', 21:'72', 22:'47', 23:'03', 24:'02', 25:'61', 26:'08', 27:'34', 28:'50', 29:'01', 30:'78', 31:'26' },
+  10: { 1:'-', 2:'64', 3:'99', 4:'62', 5:'86', 6:'38', 7:'46', 8:'74', 9:'24', 10:'16', 11:'51', 12:'54', 13:'10', 14:'93', 15:'85', 16:'57', 17:'23', 18:'80', 19:'70', 20:'47', 21:'76', 22:'57', 23:'59', 24:'44', 25:'15', 26:'80', 27:'66', 28:'54', 29:'47', 30:'70' },
+  11: { 1:'-', 2:'72', 3:'33', 4:'23', 5:'52', 6:'24', 7:'20', 8:'64', 9:'64', 10:'32', 11:'59', 12:'83', 13:'90', 14:'18', 15:'76', 16:'99', 17:'52', 18:'52', 19:'41', 20:'93', 21:'63', 22:'20' }
+};
+const delhiBazarYearlyData = {
+  0: { 1:'87', 2:'03', 3:'32', 4:'19', 5:'30', 6:'53', 7:'40', 8:'76', 9:'52', 10:'87', 11:'24', 12:'01', 13:'64', 14:'21', 15:'95', 16:'89', 17:'72', 18:'01', 19:'31', 20:'50', 21:'81', 22:'49', 23:'37', 24:'55', 25:'49', 26:'27', 27:'23', 28:'30', 29:'56', 30:'35' },
+  1: { 1:'11', 2:'18', 3:'40', 4:'93', 5:'68', 6:'10', 7:'88', 8:'65', 9:'75', 10:'33', 11:'75', 12:'52', 13:'25', 14:'56', 15:'05', 16:'29', 17:'72', 18:'93', 19:'83', 20:'93', 21:'54', 22:'12', 23:'94', 24:'91', 25:'88', 26:'25', 27:'18' },
+  2: { 1:'35', 2:'06', 3:'92', 4:'39', 5:'70', 6:'29', 7:'21', 8:'97', 9:'81', 10:'71', 11:'18', 12:'91', 13:'95', 14:'22', 15:'00', 16:'58', 17:'11', 18:'66', 19:'22', 20:'56', 21:'20', 22:'61', 23:'88', 24:'01', 25:'55', 26:'75', 27:'74', 28:'91', 29:'58', 30:'56' },
+  3: { 1:'39', 2:'11', 3:'71', 4:'83', 5:'67', 6:'11', 7:'76', 8:'30', 9:'43', 10:'27', 11:'30', 12:'63', 13:'06', 14:'20', 15:'59', 16:'30', 17:'55', 18:'97', 19:'04', 20:'36', 21:'87', 22:'83', 23:'41', 24:'60', 25:'06', 26:'58', 27:'03', 28:'80', 29:'84' },
+  4: { 1:'94', 2:'39', 3:'25', 4:'69', 5:'42', 6:'30', 7:'14', 8:'64', 9:'14', 10:'17', 11:'26', 12:'47', 13:'09', 14:'41', 15:'25', 16:'61', 17:'09', 18:'39', 19:'06', 20:'97', 21:'13', 22:'05', 23:'41', 24:'48', 25:'06', 26:'26', 27:'37', 28:'20', 29:'17', 30:'65' },
+  5: { 1:'69', 2:'54', 3:'62', 4:'15', 5:'90', 6:'12', 7:'35', 8:'32', 9:'58', 10:'93', 11:'80', 12:'19', 13:'88', 14:'72', 15:'43', 16:'44', 17:'96', 18:'97', 19:'95', 20:'80', 21:'33', 22:'81', 23:'84', 24:'50', 25:'39', 26:'77', 27:'81', 28:'33', 29:'94' },
+  6: { 1:'13', 2:'12', 3:'96', 4:'57', 5:'32', 6:'57', 7:'26', 8:'83', 9:'12', 10:'12', 11:'14', 12:'18', 13:'38', 14:'92', 15:'00', 16:'37', 17:'18', 18:'47', 19:'85', 20:'49', 21:'95', 22:'83', 23:'86', 24:'56', 25:'09', 26:'61', 27:'80', 28:'61', 29:'54', 30:'81' },
+  7: { 1:'71', 2:'09', 3:'53', 4:'12', 5:'47', 6:'61', 7:'52', 8:'91', 9:'89', 10:'85', 11:'78', 12:'94', 13:'40', 14:'69', 15:'10', 16:'34', 17:'01', 18:'01', 19:'05', 20:'36', 21:'35', 22:'14', 23:'54', 24:'61', 25:'42', 26:'04', 27:'74', 28:'49', 29:'68', 30:'63' },
+  8: { 1:'58', 2:'52', 3:'88', 4:'18', 5:'44', 6:'71', 7:'61', 8:'84', 9:'18', 10:'52', 11:'59', 12:'81', 13:'55', 14:'86', 15:'46', 16:'68', 17:'99', 18:'54', 19:'24', 20:'47', 21:'62', 22:'03', 23:'92', 24:'27', 25:'44', 26:'55', 27:'35', 28:'66', 29:'51' },
+  9: { 1:'76', 2:'25', 3:'25', 4:'91', 5:'86', 6:'29', 7:'06', 8:'07', 9:'87', 10:'71', 11:'50', 12:'22', 13:'96', 14:'12', 15:'07', 16:'66', 17:'16', 18:'74', 19:'44', 20:'29', 21:'86', 22:'73', 23:'66', 24:'53', 25:'67', 26:'28', 27:'91', 28:'74', 29:'83', 30:'55' },
+  10: { 1:'30', 2:'47', 3:'45', 4:'45', 5:'43', 6:'22', 7:'83', 8:'07', 9:'07', 10:'15', 11:'98', 12:'30', 13:'97', 14:'53', 15:'73', 16:'95', 17:'84', 18:'07', 19:'23', 20:'83', 21:'98', 22:'07', 23:'84', 24:'20', 25:'35', 26:'22', 27:'53', 28:'24', 29:'62' },
+  11: { 1:'19', 2:'65', 3:'36', 4:'21', 5:'28', 6:'09', 7:'26', 8:'32', 9:'16', 10:'89', 11:'04', 12:'49', 13:'83', 14:'60', 15:'90', 16:'46', 17:'83', 18:'95', 19:'97', 20:'05', 21:'10', 22:'36' }
+};
+const shriGaneshYearlyData = {
+  0: { 1:'12', 2:'28', 3:'88', 4:'39', 5:'37', 6:'40', 7:'01', 8:'76', 9:'85', 10:'84', 11:'84', 12:'82', 13:'48', 14:'81', 15:'34', 16:'73', 17:'60', 18:'60', 19:'56', 20:'70', 21:'70', 22:'82', 23:'72', 24:'20', 25:'16', 26:'08', 27:'73', 28:'01', 29:'19', 30:'95' },
+  1: { 1:'02', 2:'06', 3:'67', 4:'48', 5:'36', 6:'97', 7:'31', 8:'53', 9:'66', 10:'73', 11:'56', 12:'42', 13:'09', 14:'10', 15:'16', 16:'45', 17:'12', 18:'40', 19:'29', 20:'96', 21:'30', 22:'64', 23:'90', 24:'56', 25:'92', 26:'70', 27:'83' },
+  2: { 1:'36', 2:'00', 3:'17', 4:'74', 5:'14', 6:'59', 7:'57', 8:'98', 9:'94', 10:'79', 11:'76', 12:'15', 13:'36', 14:'16', 15:'48', 16:'61', 17:'45', 18:'33', 19:'33', 20:'07', 21:'26', 22:'34', 23:'71', 24:'02', 25:'90', 26:'42', 27:'16', 28:'05', 29:'00', 30:'14' },
+  3: { 1:'43', 2:'55', 3:'58', 4:'39', 5:'87', 6:'43', 7:'96', 8:'83', 9:'69', 10:'85', 11:'48', 12:'65', 13:'49', 14:'42', 15:'29', 16:'52', 17:'69', 18:'67', 19:'27', 20:'91', 21:'38', 22:'38', 23:'37', 24:'22', 25:'82', 26:'68', 27:'63', 28:'58', 29:'64' },
+  4: { 1:'48', 2:'41', 3:'86', 4:'78', 5:'69', 6:'77', 7:'94', 8:'24', 9:'08', 10:'22', 11:'17', 12:'80', 13:'12', 14:'83', 15:'79', 16:'52', 17:'20', 18:'13', 19:'03', 20:'86', 21:'51', 22:'85', 23:'73', 24:'43', 25:'79', 26:'44', 27:'07', 28:'08', 29:'02', 30:'52' },
+  5: { 1:'22', 2:'03', 3:'88', 4:'16', 5:'90', 6:'05', 7:'37', 8:'60', 9:'01', 10:'48', 11:'60', 12:'49', 13:'73', 14:'08', 15:'47', 16:'97', 17:'49', 18:'39', 19:'14', 20:'90', 21:'14', 22:'60', 23:'54', 24:'31', 25:'58', 26:'20', 27:'33', 28:'32', 29:'04' },
+  6: { 1:'92', 2:'27', 3:'42', 4:'27', 5:'87', 6:'54', 7:'45', 8:'22', 9:'94', 10:'30', 11:'96', 12:'29', 13:'96', 14:'88', 15:'77', 16:'62', 17:'75', 18:'26', 19:'22', 20:'57', 21:'44', 22:'28', 23:'75', 24:'74', 25:'92', 26:'09', 27:'93', 28:'81', 29:'04', 30:'86' },
+  7: { 1:'26', 2:'58', 3:'31', 4:'10', 5:'75', 6:'97', 7:'80', 8:'93', 9:'74', 10:'64', 11:'30', 12:'41', 13:'34', 14:'02', 15:'23', 16:'53', 17:'12', 18:'87', 19:'02', 20:'12', 21:'93', 22:'81', 23:'62', 24:'45', 25:'94', 26:'21', 27:'46', 28:'15', 29:'48', 30:'97' },
+  8: { 1:'89', 2:'54', 3:'20', 4:'01', 5:'02', 6:'25', 7:'17', 8:'83', 9:'15', 10:'12', 11:'32', 12:'42', 13:'48', 14:'34', 15:'28', 16:'94', 17:'50', 18:'38', 19:'20', 20:'80', 21:'08', 22:'98', 23:'10', 24:'48', 25:'68', 26:'43', 27:'07', 28:'90', 29:'61' },
+  9: { 1:'51', 2:'31', 3:'54', 4:'47', 5:'18', 6:'27', 7:'89', 8:'02', 9:'01', 10:'06', 11:'58', 12:'67', 13:'98', 14:'80', 15:'56', 16:'62', 17:'55', 18:'19', 19:'11', 20:'95', 21:'64', 22:'99', 23:'04', 24:'66', 25:'81', 26:'84', 27:'06', 28:'69', 29:'91', 30:'50' },
+  10: { 1:'62', 2:'51', 3:'59', 4:'07', 5:'44', 6:'64', 7:'53', 8:'50', 9:'99', 10:'05', 11:'92', 12:'01', 13:'01', 14:'61', 15:'08', 16:'05', 17:'63', 18:'94', 19:'17', 20:'71', 21:'16', 22:'58', 23:'88', 24:'95', 25:'30', 26:'56', 27:'40', 28:'33', 29:'02' },
+  11: { 1:'90', 2:'88', 3:'88', 4:'66', 5:'31', 6:'60', 7:'31', 8:'34', 9:'60', 10:'70', 11:'09', 12:'93', 13:'06', 14:'41', 15:'36', 16:'02', 17:'19', 18:'70', 19:'13', 20:'67', 21:'99', 22:'97' }
+};
+const faridabadYearlyData = {
+  0: { 1:'42', 2:'96', 3:'81', 4:'28', 5:'36', 6:'86', 7:'28', 8:'49', 9:'66', 10:'43', 11:'51', 12:'04', 13:'07', 14:'89', 15:'55', 16:'89', 17:'46', 18:'01', 19:'24', 20:'57', 21:'48', 22:'06', 23:'17', 24:'67', 25:'55', 26:'18', 27:'72', 28:'71', 29:'33', 30:'74' },
+  1: { 1:'39', 2:'90', 3:'08', 4:'40', 5:'04', 6:'35', 7:'25', 8:'10', 9:'21', 10:'30', 11:'72', 12:'14', 13:'46', 14:'84', 15:'31', 16:'59', 17:'36', 18:'01', 19:'86', 20:'29', 21:'70', 22:'89', 23:'64', 24:'12', 25:'86', 26:'99', 27:'70' },
+  2: { 1:'02', 2:'91', 3:'06', 4:'66', 5:'07', 6:'36', 7:'62', 8:'29', 9:'46', 10:'79', 11:'28', 12:'90', 13:'49', 14:'82', 15:'39', 16:'68', 17:'58', 18:'90', 19:'87', 20:'74', 21:'49', 22:'40', 23:'59', 24:'28', 25:'48', 26:'43', 27:'82', 28:'35', 29:'00', 30:'84' },
+  3: { 1:'35', 2:'33', 3:'99', 4:'59', 5:'29', 6:'39', 7:'07', 8:'91', 9:'47', 10:'05', 11:'04', 12:'65', 13:'33', 14:'04', 15:'64', 16:'03', 17:'44', 18:'21', 19:'60', 20:'64', 21:'04', 22:'60', 23:'68', 24:'91', 25:'59', 26:'31', 27:'65', 28:'25', 29:'13' },
+  4: { 1:'63', 2:'72', 3:'84', 4:'08', 5:'12', 6:'70', 7:'69', 8:'48', 9:'86', 10:'46', 11:'22', 12:'28', 13:'01', 14:'05', 15:'09', 16:'80', 17:'69', 18:'13', 19:'49', 20:'79', 21:'53', 22:'01', 23:'77', 24:'21', 25:'54', 26:'13', 27:'45', 28:'25', 29:'76', 30:'43' },
+  5: { 1:'03', 2:'51', 3:'65', 4:'04', 5:'72', 6:'32', 7:'88', 8:'39', 9:'35', 10:'85', 11:'75', 12:'79', 13:'58', 14:'23', 15:'31', 16:'57', 17:'13', 18:'77', 19:'01', 20:'56', 21:'59', 22:'19', 23:'77', 24:'14', 25:'66', 26:'08', 27:'67', 28:'06', 29:'41' },
+  6: { 1:'97', 2:'69', 3:'73', 4:'34', 5:'92', 6:'19', 7:'04', 8:'41', 9:'88', 10:'74', 11:'32', 12:'91', 13:'05', 14:'93', 15:'60', 16:'15', 17:'30', 18:'07', 19:'83', 20:'47', 21:'06', 22:'34', 23:'39', 24:'76', 25:'32', 26:'22', 27:'74', 28:'27', 29:'60', 30:'40' },
+  7: { 1:'57', 2:'06', 3:'95', 4:'12', 5:'57', 6:'22', 7:'26', 8:'81', 9:'63', 10:'58', 11:'58', 12:'75', 13:'54', 14:'49', 15:'58', 16:'90', 17:'46', 18:'22', 19:'59', 20:'91', 21:'34', 22:'41', 23:'88', 24:'77', 25:'71', 26:'49', 27:'61', 28:'23', 29:'62', 30:'07' },
+  8: { 1:'45', 2:'19', 3:'08', 4:'02', 5:'30', 6:'88', 7:'02', 8:'71', 9:'29', 10:'15', 11:'72', 12:'65', 13:'74', 14:'30', 15:'24', 16:'21', 17:'38', 18:'36', 19:'21', 20:'84', 21:'71', 22:'42', 23:'00', 24:'38', 25:'08', 26:'09', 27:'61', 28:'58', 29:'90' },
+  9: { 1:'42', 2:'05', 3:'58', 4:'36', 5:'26', 6:'01', 7:'87', 8:'92', 9:'99', 10:'08', 11:'96', 12:'55', 13:'87', 14:'11', 15:'48', 16:'29', 17:'78', 18:'78', 19:'72', 20:'29', 21:'12', 22:'26', 23:'61', 24:'21', 25:'52', 26:'09', 27:'17', 28:'99', 29:'96', 30:'74' },
+  10: { 1:'77', 2:'20', 3:'51', 4:'91', 5:'40', 6:'75', 7:'79', 8:'94', 9:'65', 10:'20', 11:'89', 12:'52', 13:'98', 14:'92', 15:'57', 16:'36', 17:'17', 18:'44', 19:'12', 20:'95', 21:'90', 22:'13', 23:'81', 24:'53', 25:'22', 26:'56', 27:'98', 28:'60', 29:'69' },
+  11: { 1:'18', 2:'59', 3:'12', 4:'46', 5:'77', 6:'93', 7:'98', 8:'66', 9:'48', 10:'26', 11:'15', 12:'18', 13:'16', 14:'76', 15:'89', 16:'39', 17:'92', 18:'29', 19:'96', 20:'45', 21:'79', 22:'19' }
+};
+const galiYearlyData = {
+  0: { 1:'58', 2:'92', 3:'99', 4:'23', 5:'40', 6:'78', 7:'11', 8:'25', 9:'21', 10:'52', 11:'78', 12:'14', 13:'58', 14:'70', 15:'02', 16:'74', 17:'34', 18:'20', 19:'31', 20:'97', 21:'50', 22:'35', 23:'02', 24:'42', 25:'82', 26:'51', 27:'47', 28:'79', 29:'34', 30:'12' },
+  1: { 1:'05', 2:'04', 3:'37', 4:'95', 5:'40', 6:'92', 7:'28', 8:'71', 9:'07', 10:'00', 11:'90', 12:'57', 13:'88', 14:'35', 15:'18', 16:'95', 17:'49', 18:'88', 19:'88', 20:'34', 21:'36', 22:'52', 23:'66', 24:'84', 25:'12', 26:'75', 27:'83' },
+  2: { 1:'92', 2:'30', 3:'17', 4:'90', 5:'74', 6:'45', 7:'22', 8:'51', 9:'99', 10:'64', 11:'24', 12:'09', 13:'20', 14:'74', 15:'82', 16:'17', 17:'45', 18:'76', 19:'43', 20:'85', 21:'01', 22:'70', 23:'86', 24:'82', 25:'30', 26:'68', 27:'83', 28:'26', 29:'21', 30:'39' },
+  3: { 1:'97', 2:'63', 3:'62', 4:'75', 5:'59', 6:'46', 7:'01', 8:'42', 9:'47', 10:'11', 11:'24', 12:'06', 13:'39', 14:'02', 15:'82', 16:'15', 17:'40', 18:'69', 19:'46', 20:'62', 21:'25', 22:'95', 23:'33', 24:'14', 25:'38', 26:'09', 27:'19', 28:'08', 29:'85' },
+  4: { 1:'54', 2:'42', 3:'74', 4:'14', 5:'87', 6:'38', 7:'33', 8:'97', 9:'64', 10:'56', 11:'83', 12:'47', 13:'58', 14:'58', 15:'35', 16:'72', 17:'85', 18:'46', 19:'86', 20:'19', 21:'60', 22:'43', 23:'23', 24:'21', 25:'72', 26:'79', 27:'17', 28:'81', 29:'06', 30:'78' },
+  5: { 1:'53', 2:'50', 3:'02', 4:'16', 5:'16', 6:'55', 7:'78', 8:'66', 9:'00', 10:'31', 11:'07', 12:'59', 13:'10', 14:'96', 15:'60', 16:'70', 17:'75', 18:'96', 19:'93', 20:'56', 21:'61', 22:'86', 23:'40', 24:'13', 25:'54', 26:'61', 27:'00', 28:'66', 29:'97' },
+  6: { 1:'78', 2:'33', 3:'49', 4:'39', 5:'36', 6:'50', 7:'41', 8:'21', 9:'75', 10:'35', 11:'04', 12:'77', 13:'45', 14:'52', 15:'08', 16:'90', 17:'14', 18:'80', 19:'57', 20:'54', 21:'11', 22:'40', 23:'43', 24:'72', 25:'58', 26:'39', 27:'72', 28:'02', 29:'16', 30:'86' },
+  7: { 1:'92', 2:'31', 3:'59', 4:'27', 5:'85', 6:'80', 7:'35', 8:'93', 9:'97', 10:'57', 11:'92', 12:'36', 13:'61', 14:'71', 15:'71', 16:'59', 17:'15', 18:'88', 19:'56', 20:'34', 21:'82', 22:'71', 23:'83', 24:'75', 25:'89', 26:'77', 27:'63', 28:'86', 29:'45', 30:'21' },
+  8: { 1:'81', 2:'96', 3:'77', 4:'26', 5:'37', 6:'94', 7:'10', 8:'64', 9:'69', 10:'40', 11:'34', 12:'35', 13:'72', 14:'87', 15:'83', 16:'91', 17:'73', 18:'50', 19:'07', 20:'66', 21:'32', 22:'00', 23:'02', 24:'90', 25:'37', 26:'66', 27:'64', 28:'03', 29:'66' },
+  9: { 1:'93', 2:'01', 3:'68', 4:'80', 5:'24', 6:'53', 7:'29', 8:'62', 9:'83', 10:'12', 11:'40', 12:'90', 13:'22', 14:'81', 15:'12', 16:'51', 17:'69', 18:'73', 19:'47', 20:'96', 21:'09', 22:'85', 23:'60', 24:'33', 25:'12', 26:'43', 27:'40', 28:'32', 29:'72', 30:'52' },
+  10: { 1:'82', 2:'78', 3:'74', 4:'02', 5:'81', 6:'62', 7:'57', 8:'69', 9:'01', 10:'29', 11:'37', 12:'15', 13:'26', 14:'97', 15:'81', 16:'51', 17:'45', 18:'05', 19:'85', 20:'47', 21:'41', 22:'55', 23:'52', 24:'90', 25:'79', 26:'52', 27:'79', 28:'87', 29:'22' },
+  11: { 1:'06', 2:'98', 3:'49', 4:'93', 5:'57', 6:'68', 7:'20', 8:'19', 9:'98', 10:'19', 11:'32', 12:'84', 13:'29', 14:'36', 15:'21', 16:'35', 17:'99', 18:'33', 19:'89', 20:'18', 21:'29' }
+};
+const gaziabadYearlyData = {
+  0: { 1:'66', 2:'05', 3:'91', 4:'13', 5:'05', 6:'13', 7:'44', 8:'04', 9:'28', 10:'33', 11:'73', 12:'21', 13:'88', 14:'84', 15:'79', 16:'97', 17:'37', 18:'67', 19:'87', 20:'06', 21:'46', 22:'79', 23:'71', 24:'42', 25:'31', 26:'17', 27:'78', 28:'00', 29:'65', 30:'81' },
+  1: { 1:'17', 2:'99', 3:'42', 4:'84', 5:'76', 6:'35', 7:'13', 8:'84', 9:'95', 10:'83', 11:'52', 12:'47', 13:'95', 14:'59', 15:'19', 16:'00', 17:'98', 18:'81', 19:'50', 20:'78', 21:'40', 22:'54', 23:'29', 24:'44', 25:'83', 26:'18', 27:'68' },
+  2: { 1:'10', 2:'10', 3:'13', 4:'65', 5:'46', 6:'02', 7:'60', 8:'78', 9:'26', 10:'74', 11:'58', 12:'18', 13:'72', 14:'75', 15:'27', 16:'12', 17:'26', 18:'76', 19:'26', 20:'23', 21:'17', 22:'28', 23:'10', 24:'75', 25:'70', 26:'34', 27:'43', 28:'05', 29:'14', 30:'20' },
+  3: { 1:'12', 2:'78', 3:'00', 4:'77', 5:'17', 6:'59', 7:'26', 8:'88', 9:'97', 10:'77', 11:'53', 12:'52', 13:'14', 14:'73', 15:'19', 16:'14', 17:'47', 18:'62', 19:'79', 20:'34', 21:'08', 22:'21', 23:'51', 24:'20', 25:'76', 26:'35', 27:'54', 28:'03', 29:'11' },
+  4: { 1:'15', 2:'79', 3:'93', 4:'78', 5:'15', 6:'92', 7:'47', 8:'33', 9:'44', 10:'86', 11:'43', 12:'43', 13:'08', 14:'27', 15:'17', 16:'06', 17:'54', 18:'81', 19:'83', 20:'10', 21:'17', 22:'00', 23:'18', 24:'88', 25:'86', 26:'08', 27:'45', 28:'41', 29:'65', 30:'76' },
+  5: { 1:'52', 2:'29', 3:'85', 4:'72', 5:'72', 6:'66', 7:'32', 8:'70', 9:'21', 10:'33', 11:'00', 12:'20', 13:'91', 14:'52', 15:'49', 16:'49', 17:'32', 18:'59', 19:'23', 20:'84', 21:'83', 22:'37', 23:'70', 24:'19', 25:'30', 26:'48', 27:'85', 28:'40', 29:'77' },
+  6: { 1:'69', 2:'11', 3:'31', 4:'24', 5:'91', 6:'54', 7:'48', 8:'71', 9:'29', 10:'42', 11:'04', 12:'15', 13:'87', 14:'75', 15:'77', 16:'05', 17:'30', 18:'51', 19:'45', 20:'32', 21:'82', 22:'09', 23:'54', 24:'73', 25:'70', 26:'84', 27:'07', 28:'67', 29:'09', 30:'52' },
+  7: { 1:'23', 2:'15', 3:'60', 4:'22', 5:'89', 6:'60', 7:'99', 8:'53', 9:'69', 10:'31', 11:'63', 12:'79', 13:'38', 14:'40', 15:'99', 16:'20', 17:'32', 18:'58', 19:'11', 20:'22', 21:'50', 22:'11', 23:'99', 24:'95', 25:'53', 26:'90', 27:'93', 28:'59', 29:'64', 30:'87' },
+  8: { 1:'86', 2:'85', 3:'32', 4:'95', 5:'68', 6:'69', 7:'02', 8:'93', 9:'93', 10:'72', 11:'98', 12:'16', 13:'47', 14:'50', 15:'19', 16:'42', 17:'34', 18:'03', 19:'86', 20:'24', 21:'70', 22:'50', 23:'42', 24:'32', 25:'63', 26:'18', 27:'66', 28:'03', 29:'20' },
+  9: { 1:'67', 2:'81', 3:'95', 4:'98', 5:'78', 6:'38', 7:'84', 8:'74', 9:'89', 10:'71', 11:'46', 12:'48', 13:'58', 14:'80', 15:'74', 16:'42', 17:'15', 18:'16', 19:'23', 20:'16', 21:'86', 22:'55', 23:'35', 24:'77', 25:'09', 26:'34', 27:'26', 28:'87', 29:'30', 30:'71' },
+  10: { 1:'63', 2:'79', 3:'15', 4:'41', 5:'07', 6:'55', 7:'24', 8:'77', 9:'18', 10:'05', 11:'93', 12:'16', 13:'94', 14:'54', 15:'85', 16:'25', 17:'33', 18:'57', 19:'47', 20:'15', 21:'94', 22:'37', 23:'73', 24:'93', 25:'61', 26:'24', 27:'19', 28:'84', 29:'55' },
+  11: { 1:'66', 2:'79', 3:'16', 4:'16', 5:'26', 6:'22', 7:'98', 8:'44', 9:'23', 10:'18', 11:'84', 12:'81', 13:'56', 14:'50', 15:'74', 16:'31', 17:'61', 18:'29', 19:'60', 20:'96', 21:'34' }
+};
+const bombay32YearlyData = {
+  0: { 1:'56', 2:'52', 3:'46', 4:'89', 5:'15', 6:'77', 7:'63', 8:'10', 9:'06', 10:'81', 11:'59', 12:'56', 13:'93', 14:'96', 15:'72', 16:'31', 17:'59', 18:'62', 19:'36', 20:'91', 21:'58', 22:'18', 23:'75', 24:'95', 25:'58', 26:'09', 27:'52', 28:'54', 29:'18', 30:'26', 31:'52' },
+  1: { 1:'84', 2:'01', 3:'37', 4:'63', 5:'98', 6:'52', 7:'00', 8:'31', 9:'14', 10:'60', 11:'70', 12:'01', 13:'46', 14:'64', 15:'18', 16:'48', 17:'90', 18:'38', 19:'66', 20:'72', 21:'25', 22:'27', 23:'63', 24:'97', 25:'69', 26:'66', 27:'35', 28:'58' },
+  2: { 1:'43', 2:'74', 3:'89', 4:'30', 5:'29', 6:'81', 7:'23', 8:'40', 9:'19', 10:'15', 11:'80', 12:'87', 13:'81', 14:'75', 15:'82', 16:'81', 17:'17', 18:'82', 19:'40', 20:'17', 21:'58', 22:'97', 23:'86', 24:'04', 25:'06', 26:'93', 27:'16', 28:'39', 29:'81', 30:'71', 31:'19' },
+  3: { 1:'02', 2:'41', 3:'16', 4:'37', 5:'81', 6:'02', 7:'48', 8:'89', 9:'46', 10:'69', 11:'32', 12:'16', 13:'08', 14:'89', 15:'15', 16:'88', 17:'26', 18:'51', 19:'15', 20:'52', 21:'11', 22:'46', 23:'43', 24:'37', 25:'53', 26:'44', 27:'79', 28:'19', 29:'35', 30:'18' },
+  4: { 1:'22', 2:'80', 3:'34', 4:'60', 5:'72', 6:'79', 7:'27', 8:'45', 9:'70', 10:'70', 11:'10', 12:'27', 13:'67', 14:'32', 15:'86', 16:'14', 17:'18', 18:'13', 19:'09', 20:'45', 21:'38', 22:'63', 23:'25', 24:'19', 25:'27', 26:'62', 27:'96', 28:'63', 29:'63', 30:'94', 31:'50' },
+  5: { 1:'36', 2:'78', 3:'85', 4:'52', 5:'81', 6:'74', 7:'94', 8:'66', 9:'37', 10:'32', 11:'96', 12:'41', 13:'58', 14:'64', 15:'54', 16:'13', 17:'85', 18:'75', 19:'45', 20:'76', 21:'31', 22:'79', 23:'22', 24:'71', 25:'12', 26:'02', 27:'72', 28:'92', 29:'00', 30:'33' },
+  6: { 1:'57', 2:'13', 3:'96', 4:'49', 5:'76', 6:'46', 7:'85', 8:'69', 9:'36', 10:'39', 11:'59', 12:'99', 13:'31', 14:'62', 15:'94', 16:'56', 17:'61', 18:'38', 19:'46', 20:'97', 21:'60', 22:'21', 23:'71', 24:'32', 25:'46', 26:'24', 27:'48', 28:'08', 29:'66', 30:'00', 31:'87' },
+  7: { 1:'71', 2:'90', 3:'45', 4:'34', 5:'33', 6:'96', 7:'26', 8:'62', 9:'90', 10:'22', 11:'09', 12:'59', 13:'55', 14:'67', 15:'72', 16:'28', 17:'09', 18:'77', 19:'25', 20:'10', 21:'58', 22:'37', 23:'04', 24:'88', 25:'91', 26:'41', 27:'49', 28:'60', 29:'49', 30:'12', 31:'48' },
+  8: { 1:'05', 2:'79', 3:'71', 4:'03', 5:'02', 6:'04', 7:'54', 8:'37', 9:'67', 10:'93', 11:'14', 12:'73', 13:'01', 14:'64', 15:'79', 16:'15', 17:'41', 18:'84', 19:'18', 20:'37', 21:'06', 22:'15', 23:'90', 24:'60', 25:'98', 26:'45', 27:'98', 28:'89', 29:'16', 30:'64' },
+  9: { 1:'62', 2:'03', 3:'87', 4:'09', 5:'12', 6:'47', 7:'57', 8:'64', 9:'43', 10:'34', 11:'48', 12:'85', 13:'92', 14:'50', 15:'58', 16:'23', 17:'85', 18:'73', 19:'22', 20:'26', 21:'31', 22:'04', 23:'86', 24:'89', 25:'78', 26:'40', 27:'65', 28:'18', 29:'74', 30:'98', 31:'14' },
+  10: { 1:'52', 2:'31', 3:'46', 4:'48', 5:'64', 6:'01', 7:'03', 8:'73', 9:'22', 10:'25', 11:'53', 12:'03', 13:'06', 14:'48', 15:'09', 16:'78', 17:'00', 18:'03', 19:'66', 20:'38', 21:'86', 22:'85', 23:'81', 24:'19', 25:'54', 26:'39', 27:'31', 28:'85', 29:'53', 30:'19' },
+  11: { 1:'80', 2:'70', 3:'87', 4:'34', 5:'34', 6:'57', 7:'13', 8:'42', 9:'92', 10:'93', 11:'63', 12:'71', 13:'92', 14:'33', 15:'84', 16:'29', 17:'71', 18:'53', 19:'82', 20:'08', 21:'65', 22:'30', 23:'61', 24:'18', 25:'13', 26:'37', 27:'37', 28:'93', 29:'51', 30:'80', 31:'52' }
+};
+const lucknowcityYearlyData = {
+  0: { 1:'70', 2:'78', 3:'32', 4:'07', 5:'05', 6:'13', 7:'18', 8:'39', 9:'47', 10:'85', 11:'34', 12:'51', 13:'98', 14:'11', 15:'36', 16:'14', 17:'83', 18:'55', 19:'39', 20:'12', 21:'96', 22:'46', 23:'87', 24:'19', 25:'80', 26:'30', 27:'06', 28:'91', 29:'53', 30:'34', 31:'93' },
+  1: { 1:'26', 2:'94', 3:'88', 4:'76', 5:'51', 6:'53', 7:'42', 8:'02', 9:'79', 10:'98', 11:'48', 12:'08', 13:'04', 14:'31', 15:'25', 16:'36', 17:'11', 18:'81', 19:'41', 20:'28', 21:'87', 22:'19', 23:'13', 24:'14', 25:'74', 26:'18', 27:'78', 28:'55' },
+  2: { 1:'16', 2:'23', 3:'78', 4:'37', 5:'80', 6:'57', 7:'99', 8:'08', 9:'25', 10:'09', 11:'58', 12:'52', 13:'50', 14:'74', 15:'04', 16:'44', 17:'11', 18:'89', 19:'78', 20:'99', 21:'30', 22:'50', 23:'52', 24:'36', 25:'77', 26:'98', 27:'38', 28:'26', 29:'93', 30:'45', 31:'93' },
+  3: { 1:'85', 2:'27', 3:'93', 4:'01', 5:'91', 6:'37', 7:'01', 8:'22', 9:'75', 10:'80', 11:'93', 12:'79', 13:'50', 14:'05', 15:'28', 16:'62', 17:'63', 18:'39', 19:'26', 20:'58', 21:'47', 22:'80', 23:'37', 24:'79', 25:'26', 26:'96', 27:'78', 28:'74', 29:'11', 30:'80' },
+  4: { 1:'59', 2:'34', 3:'31', 4:'61', 5:'78', 6:'24', 7:'04', 8:'33', 9:'11', 10:'60', 11:'91', 12:'51', 13:'61', 14:'10', 15:'66', 16:'59', 17:'09', 18:'67', 19:'27', 20:'56', 21:'86', 22:'83', 23:'90', 24:'09', 25:'17', 26:'52', 27:'50', 28:'81', 29:'53', 30:'37', 31:'16' },
+  5: { 1:'92', 2:'71', 3:'88', 4:'79', 5:'89', 6:'63', 7:'57', 8:'99', 9:'34', 10:'95', 11:'36', 12:'84', 13:'58', 14:'93', 15:'69', 16:'71', 17:'21', 18:'90', 19:'10', 20:'75', 21:'65', 22:'96', 23:'30', 24:'64', 25:'87', 26:'62', 27:'64', 28:'66', 29:'05', 30:'40' },
+  6: { 1:'59', 2:'73', 3:'72', 4:'18', 5:'32', 6:'78', 7:'27', 8:'66', 9:'22', 10:'70', 11:'56', 12:'55', 13:'69', 14:'90', 15:'58', 16:'73', 17:'83', 18:'89', 19:'25', 20:'81', 21:'82', 22:'15', 23:'41', 24:'87', 25:'07', 26:'87', 27:'44', 28:'16', 29:'39', 30:'26', 31:'03' },
+  7: { 1:'99', 2:'32', 3:'85', 4:'45', 5:'33', 6:'67', 7:'36', 8:'73', 9:'67', 10:'02', 11:'91', 12:'09', 13:'06', 14:'84', 15:'26', 16:'91', 17:'36', 18:'06', 19:'70', 20:'68', 21:'18', 22:'11', 23:'84', 24:'63', 25:'60', 26:'37', 27:'16', 28:'61', 29:'82', 30:'11', 31:'12' },
+  8: { 1:'17', 2:'43', 3:'92', 4:'23', 5:'12', 6:'33', 7:'94', 8:'14', 9:'28', 10:'46', 11:'44', 12:'62', 13:'96', 14:'32', 15:'44', 16:'83', 17:'93', 18:'19', 19:'23', 20:'25', 21:'23', 22:'54', 23:'77', 24:'13', 25:'29', 26:'51', 27:'24', 28:'74', 29:'70', 30:'73' },
+  9: { 1:'79', 2:'81', 3:'60', 4:'16', 5:'65', 6:'02', 7:'69', 8:'84', 9:'48', 10:'30', 11:'41', 12:'28', 13:'20', 14:'63', 15:'14', 16:'73', 17:'23', 18:'20', 19:'68', 20:'18', 21:'02', 22:'56', 23:'41', 24:'00', 25:'42', 26:'21', 27:'34', 28:'44', 29:'27', 30:'06', 31:'61' },
+  10: { 1:'18', 2:'68', 3:'28', 4:'30', 5:'00', 6:'60', 7:'25', 8:'57', 9:'07', 10:'35', 11:'64', 12:'20', 13:'77', 14:'00', 15:'44', 16:'73', 17:'65', 18:'51', 19:'48', 20:'11', 21:'06', 22:'75', 23:'17', 24:'78', 25:'02', 26:'72', 27:'04', 28:'23', 29:'36', 30:'79' },
+  11: { 1:'82', 2:'23', 3:'33', 4:'64', 5:'33', 6:'42', 7:'47', 8:'33', 9:'16', 10:'34', 11:'81', 12:'63', 13:'14', 14:'43', 15:'67', 16:'84', 17:'54', 18:'48', 19:'58', 20:'58', 21:'89', 22:'05', 23:'63', 24:'24', 25:'11', 26:'66', 27:'27', 28:'61', 29:'66', 30:'69', 31:'19' }
+};
+const mpcityYearlyData = {
+  0: { 1:'98', 2:'16', 3:'59', 4:'73', 5:'09', 6:'73', 7:'04', 8:'33', 9:'37', 10:'81', 11:'62', 12:'28', 13:'34', 14:'27', 15:'61', 16:'99', 17:'27', 18:'33', 19:'66', 20:'02', 21:'58', 22:'49', 23:'55', 24:'74', 25:'55', 26:'55', 27:'00', 28:'32', 29:'84', 30:'30', 31:'02' },
+  1: { 1:'90', 2:'33', 3:'40', 4:'58', 5:'67', 6:'82', 7:'29', 8:'27', 9:'02', 10:'93', 11:'58', 12:'21', 13:'79', 14:'29', 15:'92', 16:'76', 17:'25', 18:'76', 19:'74', 20:'72', 21:'95', 22:'80', 23:'56', 24:'12', 25:'88', 26:'41', 27:'42', 28:'50' },
+  2: { 1:'56', 2:'90', 3:'31', 4:'90', 5:'44', 6:'84', 7:'50', 8:'37', 9:'91', 10:'88', 11:'08', 12:'33', 13:'46', 14:'92', 15:'19', 16:'78', 17:'01', 18:'85', 19:'09', 20:'46', 21:'20', 22:'10', 23:'16', 24:'19', 25:'78', 26:'38', 27:'81', 28:'06', 29:'99', 30:'42', 31:'98' },
+  3: { 1:'32', 2:'08', 3:'37', 4:'60', 5:'57', 6:'29', 7:'61', 8:'15', 9:'93', 10:'89', 11:'22', 12:'97', 13:'15', 14:'15', 15:'15', 16:'04', 17:'71', 18:'80', 19:'42', 20:'11', 21:'80', 22:'85', 23:'39', 24:'10', 25:'78', 26:'43', 27:'08', 28:'74', 29:'75', 30:'16' },
+  4: { 1:'17', 2:'92', 3:'58', 4:'92', 5:'35', 6:'96', 7:'80', 8:'76', 9:'84', 10:'85', 11:'69', 12:'55', 13:'42', 14:'69', 15:'34', 16:'89', 17:'74', 18:'03', 19:'74', 20:'66', 21:'36', 22:'51', 23:'89', 24:'14', 25:'98', 26:'38', 27:'73', 28:'00', 29:'35', 30:'40', 31:'20' },
+  5: { 1:'02', 2:'91', 3:'63', 4:'50', 5:'61', 6:'11', 7:'30', 8:'77', 9:'78', 10:'36', 11:'62', 12:'62', 13:'76', 14:'06', 15:'71', 16:'93', 17:'06', 18:'25', 19:'22', 20:'43', 21:'30', 22:'30', 23:'21', 24:'19', 25:'63', 26:'83', 27:'62', 28:'15', 29:'20', 30:'14' },
+  6: { 1:'80', 2:'56', 3:'02', 4:'74', 5:'41', 6:'27', 7:'08', 8:'42', 9:'31', 10:'10', 11:'49', 12:'95', 13:'79', 14:'76', 15:'84', 16:'87', 17:'71', 18:'25', 19:'85', 20:'46', 21:'56', 22:'40', 23:'47', 24:'39', 25:'61', 26:'44', 27:'53', 28:'52', 29:'08', 30:'28', 31:'84' },
+  7: { 1:'34', 2:'39', 3:'59', 4:'97', 5:'19', 6:'25', 7:'84', 8:'34', 9:'53', 10:'11', 11:'91', 12:'27', 13:'71', 14:'01', 15:'62', 16:'76', 17:'77', 18:'41', 19:'69', 20:'64', 21:'89', 22:'79', 23:'09', 24:'12', 25:'07', 26:'09', 27:'27', 28:'54', 29:'59', 30:'54', 31:'18' },
+  8: { 1:'83', 2:'76', 3:'74', 4:'93', 5:'60', 6:'23', 7:'86', 8:'87', 9:'41', 10:'12', 11:'73', 12:'27', 13:'74', 14:'27', 15:'68', 16:'29', 17:'85', 18:'56', 19:'78', 20:'95', 21:'38', 22:'98', 23:'83', 24:'92', 25:'22', 26:'13', 27:'31', 28:'53', 29:'88', 30:'31' },
+  9: { 1:'98', 2:'24', 3:'75', 4:'03', 5:'57', 6:'95', 7:'84', 8:'37', 9:'18', 10:'24', 11:'01', 12:'14', 13:'97', 14:'26', 15:'82', 16:'52', 17:'17', 18:'50', 19:'94', 20:'85', 21:'63', 22:'95', 23:'99', 24:'34', 25:'06', 26:'37', 27:'16', 28:'95', 29:'89', 30:'18', 31:'33' },
+  10: { 1:'30', 2:'67', 3:'03', 4:'14', 5:'69', 6:'58', 7:'08', 8:'46', 9:'98', 10:'80', 11:'87', 12:'70', 13:'46', 14:'02', 15:'70', 16:'05', 17:'54', 18:'25', 19:'58', 20:'67', 21:'98', 22:'86', 23:'33', 24:'58', 25:'96', 26:'76', 27:'51', 28:'56', 29:'35', 30:'05' },
+  11: { 1:'50', 2:'69', 3:'33', 4:'94', 5:'22', 6:'86', 7:'56', 8:'88', 9:'65', 10:'88', 11:'25', 12:'82', 13:'19', 14:'52', 15:'98', 16:'24', 17:'17', 18:'19', 19:'31', 20:'99', 21:'52', 22:'61', 23:'05', 24:'98', 25:'01', 26:'87', 27:'69', 28:'56', 29:'10', 30:'65', 31:'37' }
+};
+const shimlasuperYearlyData = {
+  0: { 1:'24', 2:'86', 3:'96', 4:'91', 5:'51', 6:'33', 7:'80', 8:'13', 9:'49', 10:'29', 11:'01', 12:'15', 13:'73', 14:'22', 15:'24', 16:'06', 17:'80', 18:'97', 19:'66', 20:'55', 21:'10', 22:'28', 23:'43', 24:'23', 25:'02', 26:'43', 27:'84', 28:'45', 29:'02', 30:'87', 31:'64' },
+  1: { 1:'50', 2:'53', 3:'03', 4:'16', 5:'13', 6:'56', 7:'89', 8:'71', 9:'11', 10:'09', 11:'38', 12:'42', 13:'33', 14:'31', 15:'31', 16:'46', 17:'19', 18:'41', 19:'35', 20:'93', 21:'10', 22:'44', 23:'99', 24:'85', 25:'92', 26:'94', 27:'10', 28:'33' },
+  2: { 1:'44', 2:'00', 3:'77', 4:'25', 5:'79', 6:'09', 7:'57', 8:'53', 9:'58', 10:'83', 11:'15', 12:'70', 13:'02', 14:'36', 15:'86', 16:'25', 17:'19', 18:'92', 19:'40', 20:'34', 21:'77', 22:'45', 23:'26', 24:'88', 25:'28', 26:'17', 27:'46', 28:'13', 29:'55', 30:'93', 31:'06' },
+  3: { 1:'13', 2:'71', 3:'31', 4:'49', 5:'90', 6:'48', 7:'68', 8:'47', 9:'73', 10:'77', 11:'59', 12:'38', 13:'68', 14:'77', 15:'59', 16:'13', 17:'18', 18:'11', 19:'59', 20:'67', 21:'97', 22:'66', 23:'24', 24:'10', 25:'16', 26:'84', 27:'77', 28:'14', 29:'67', 30:'13' },
+  4: { 1:'05', 2:'04', 3:'52', 4:'10', 5:'24', 6:'86', 7:'80', 8:'63', 9:'39', 10:'01', 11:'05', 12:'36', 13:'22', 14:'05', 15:'64', 16:'01', 17:'98', 18:'74', 19:'76', 20:'44', 21:'06', 22:'90', 23:'04', 24:'53', 25:'02', 26:'75', 27:'52', 28:'67', 29:'01', 30:'19', 31:'24' },
+  5: { 1:'59', 2:'71', 3:'78', 4:'19', 5:'17', 6:'69', 7:'68', 8:'47', 9:'54', 10:'33', 11:'54', 12:'33', 13:'87', 14:'51', 15:'16', 16:'56', 17:'95', 18:'38', 19:'69', 20:'50', 21:'99', 22:'52', 23:'24', 24:'63', 25:'20', 26:'41', 27:'62', 28:'80', 29:'15', 30:'90' },
+  6: { 1:'42', 2:'64', 3:'24', 4:'51', 5:'16', 6:'88', 7:'52', 8:'01', 9:'95', 10:'20', 11:'92', 12:'39', 13:'12', 14:'74', 15:'30', 16:'51', 17:'33', 18:'23', 19:'37', 20:'83', 21:'80', 22:'79', 23:'42', 24:'42', 25:'88', 26:'01', 27:'21', 28:'17', 29:'94', 30:'57', 31:'35' },
+  7: { 1:'97', 2:'31', 3:'38', 4:'71', 5:'79', 6:'12', 7:'02', 8:'37', 9:'70', 10:'02', 11:'51', 12:'86', 13:'22', 14:'49', 15:'65', 16:'52', 17:'51', 18:'82', 19:'59', 20:'82', 21:'91', 22:'19', 23:'46', 24:'07', 25:'33', 26:'41', 27:'04', 28:'03', 29:'24', 30:'47', 31:'46' },
+  8: { 1:'28', 2:'03', 3:'97', 4:'60', 5:'00', 6:'27', 7:'97', 8:'28', 9:'43', 10:'28', 11:'36', 12:'59', 13:'89', 14:'37', 15:'58', 16:'88', 17:'46', 18:'80', 19:'73', 20:'85', 21:'65', 22:'37', 23:'71', 24:'73', 25:'84', 26:'31', 27:'33', 28:'18', 29:'39', 30:'33' },
+  9: { 1:'63', 2:'18', 3:'39', 4:'67', 5:'97', 6:'72', 7:'05', 8:'05', 9:'32', 10:'22', 11:'34', 12:'29', 13:'15', 14:'78', 15:'63', 16:'50', 17:'75', 18:'33', 19:'16', 20:'73', 21:'58', 22:'13', 23:'35', 24:'74', 25:'15', 26:'73', 27:'76', 28:'66', 29:'14', 30:'50', 31:'37' },
+  10: { 1:'17', 2:'08', 3:'88', 4:'85', 5:'41', 6:'88', 7:'49', 8:'24', 9:'31', 10:'10', 11:'94', 12:'16', 13:'37', 14:'59', 15:'21', 16:'06', 17:'28', 18:'06', 19:'05', 20:'35', 21:'55', 22:'51', 23:'30', 24:'38', 25:'92', 26:'14', 27:'45', 28:'79', 29:'62', 30:'22' },
+  11: { 1:'18', 2:'62', 3:'78', 4:'66', 5:'49', 6:'79', 7:'74', 8:'30', 9:'80', 10:'41', 11:'21', 12:'89', 13:'45', 14:'77', 15:'69', 16:'11', 17:'17', 18:'07', 19:'74', 20:'69', 21:'20', 22:'13', 23:'45', 24:'82', 25:'21', 26:'43', 27:'78', 28:'92', 29:'63', 30:'36', 31:'41' }
+};
+const jaisalmernewYearlyData = {
+  0: { 1:'45', 2:'86', 3:'80', 4:'51', 5:'17', 6:'62', 7:'95', 8:'93', 9:'35', 10:'89', 11:'68', 12:'06', 13:'29', 14:'13', 15:'39', 16:'75', 17:'77', 18:'55', 19:'01', 20:'34', 21:'18', 22:'28', 23:'50', 24:'44', 25:'34', 26:'47', 27:'83', 28:'58', 29:'37', 30:'31', 31:'12' },
+  1: { 1:'74', 2:'44', 3:'97', 4:'69', 5:'03', 6:'60', 7:'17', 8:'90', 9:'23', 10:'97', 11:'77', 12:'69', 13:'14', 14:'62', 15:'05', 16:'00', 17:'91', 18:'57', 19:'57', 20:'79', 21:'83', 22:'53', 23:'27', 24:'05', 25:'72', 26:'00', 27:'62', 28:'36' },
+  2: { 1:'90', 2:'54', 3:'01', 4:'37', 5:'20', 6:'33', 7:'39', 8:'94', 9:'70', 10:'23', 11:'78', 12:'38', 13:'66', 14:'13', 15:'03', 16:'12', 17:'58', 18:'80', 19:'79', 20:'22', 21:'56', 22:'78', 23:'79', 24:'30', 25:'57', 26:'28', 27:'15', 28:'68', 29:'11', 30:'65', 31:'44' },
+  3: { 1:'86', 2:'05', 3:'50', 4:'28', 5:'53', 6:'69', 7:'85', 8:'16', 9:'22', 10:'24', 11:'13', 12:'37', 13:'37', 14:'63', 15:'11', 16:'01', 17:'60', 18:'31', 19:'38', 20:'29', 21:'88', 22:'06', 23:'53', 24:'69', 25:'04', 26:'09', 27:'09', 28:'94', 29:'60', 30:'36' },
+  4: { 1:'62', 2:'65', 3:'21', 4:'56', 5:'13', 6:'23', 7:'93', 8:'91', 9:'48', 10:'47', 11:'72', 12:'28', 13:'55', 14:'48', 15:'82', 16:'07', 17:'37', 18:'11', 19:'58', 20:'01', 21:'96', 22:'68', 23:'51', 24:'19', 25:'03', 26:'98', 27:'06', 28:'44', 29:'36', 30:'62', 31:'46' },
+  5: { 1:'33', 2:'09', 3:'49', 4:'10', 5:'25', 6:'85', 7:'51', 8:'13', 9:'42', 10:'46', 11:'40', 12:'48', 13:'62', 14:'50', 15:'13', 16:'87', 17:'86', 18:'93', 19:'36', 20:'20', 21:'51', 22:'23', 23:'19', 24:'78', 25:'86', 26:'38', 27:'62', 28:'08', 29:'68', 30:'72' },
+  6: { 1:'51', 2:'88', 3:'93', 4:'98', 5:'95', 6:'57', 7:'61', 8:'81', 9:'13', 10:'34', 11:'54', 12:'62', 13:'77', 14:'90', 15:'68', 16:'96', 17:'30', 18:'48', 19:'72', 20:'73', 21:'43', 22:'82', 23:'31', 24:'66', 25:'61', 26:'67', 27:'41', 28:'37', 29:'57', 30:'70', 31:'21' },
+  7: { 1:'40', 2:'63', 3:'23', 4:'91', 5:'41', 6:'41', 7:'18', 8:'70', 9:'04', 10:'67', 11:'97', 12:'73', 13:'57', 14:'92', 15:'04', 16:'98', 17:'48', 18:'88', 19:'44', 20:'86', 21:'66', 22:'15', 23:'01', 24:'05', 25:'50', 26:'27', 27:'22', 28:'87', 29:'11', 30:'86', 31:'57' },
+  8: { 1:'41', 2:'26', 3:'97', 4:'09', 5:'16', 6:'82', 7:'74', 8:'88', 9:'17', 10:'62', 11:'31', 12:'39', 13:'07', 14:'96', 15:'32', 16:'82', 17:'80', 18:'07', 19:'95', 20:'38', 21:'43', 22:'87', 23:'48', 24:'56', 25:'50', 26:'78', 27:'43', 28:'94', 29:'96', 30:'91' },
+  9: { 1:'64', 2:'63', 3:'57', 4:'91', 5:'87', 6:'33', 7:'52', 8:'99', 9:'13', 10:'85', 11:'41', 12:'53', 13:'49', 14:'83', 15:'86', 16:'78', 17:'49', 18:'90', 19:'56', 20:'05', 21:'32', 22:'98', 23:'63', 24:'50', 25:'87', 26:'33', 27:'07', 28:'67', 29:'95', 30:'83', 31:'31' },
+  10: { 1:'25', 2:'16', 3:'56', 4:'32', 5:'36', 6:'90', 7:'37', 8:'85', 9:'99', 10:'65', 11:'96', 12:'81', 13:'65', 14:'03', 15:'42', 16:'77', 17:'40', 18:'31', 19:'43', 20:'32', 21:'37', 22:'49', 23:'41', 24:'52', 25:'29', 26:'08', 27:'98', 28:'66', 29:'10', 30:'93' },
+  11: { 1:'30', 2:'28', 3:'89', 4:'46', 5:'34', 6:'82', 7:'42', 8:'43', 9:'13', 10:'17', 11:'05', 12:'00', 13:'73', 14:'82', 15:'00', 16:'01', 17:'86', 18:'51', 19:'47', 20:'90', 21:'95', 22:'65', 23:'39', 24:'67', 25:'57', 26:'65', 27:'33', 28:'33', 29:'94', 30:'08', 31:'13' }
+};
+const dharaviYearlyData = {
+  0: { 1:'15', 2:'16', 3:'02', 4:'32', 5:'91', 6:'92', 7:'37', 8:'57', 9:'09', 10:'55', 11:'17', 12:'23', 13:'11', 14:'15', 15:'56', 16:'17', 17:'27', 18:'39', 19:'90', 20:'65', 21:'44', 22:'81', 23:'71', 24:'56', 25:'27', 26:'12', 27:'31', 28:'59', 29:'85', 30:'94', 31:'51' },
+  1: { 1:'89', 2:'59', 3:'45', 4:'78', 5:'81', 6:'57', 7:'09', 8:'14', 9:'11', 10:'02', 11:'24', 12:'56', 13:'36', 14:'24', 15:'77', 16:'46', 17:'54', 18:'84', 19:'12', 20:'31', 21:'51', 22:'17', 23:'26', 24:'16', 25:'83', 26:'40', 27:'23', 28:'97' },
+  2: { 1:'19', 2:'53', 3:'00', 4:'67', 5:'88', 6:'78', 7:'69', 8:'17', 9:'92', 10:'37', 11:'83', 12:'85', 13:'33', 14:'96', 15:'30', 16:'56', 17:'19', 18:'46', 19:'39', 20:'48', 21:'73', 22:'72', 23:'44', 24:'67', 25:'67', 26:'02', 27:'69', 28:'22', 29:'10', 30:'55', 31:'26' },
+  3: { 1:'62', 2:'41', 3:'76', 4:'95', 5:'89', 6:'30', 7:'48', 8:'21', 9:'65', 10:'69', 11:'16', 12:'38', 13:'97', 14:'60', 15:'18', 16:'86', 17:'42', 18:'21', 19:'60', 20:'26', 21:'26', 22:'67', 23:'03', 24:'46', 25:'98', 26:'31', 27:'46', 28:'74', 29:'81', 30:'54' },
+  4: { 1:'33', 2:'93', 3:'48', 4:'36', 5:'11', 6:'40', 7:'30', 8:'27', 9:'13', 10:'72', 11:'71', 12:'85', 13:'76', 14:'02', 15:'09', 16:'26', 17:'53', 18:'58', 19:'23', 20:'19', 21:'08', 22:'59', 23:'39', 24:'95', 25:'14', 26:'14', 27:'04', 28:'78', 29:'95', 30:'87', 31:'31' },
+  5: { 1:'45', 2:'65', 3:'39', 4:'58', 5:'38', 6:'86', 7:'63', 8:'22', 9:'97', 10:'42', 11:'13', 12:'00', 13:'51', 14:'77', 15:'56', 16:'29', 17:'07', 18:'73', 19:'75', 20:'83', 21:'89', 22:'16', 23:'51', 24:'72', 25:'07', 26:'53', 27:'21', 28:'56', 29:'80', 30:'08' },
+  6: { 1:'31', 2:'39', 3:'49', 4:'72', 5:'21', 6:'22', 7:'87', 8:'29', 9:'05', 10:'95', 11:'15', 12:'27', 13:'81', 14:'28', 15:'43', 16:'07', 17:'93', 18:'32', 19:'13', 20:'87', 21:'40', 22:'57', 23:'69', 24:'04', 25:'85', 26:'07', 27:'95', 28:'57', 29:'25', 30:'00', 31:'12' },
+  7: { 1:'33', 2:'16', 3:'30', 4:'76', 5:'70', 6:'67', 7:'49', 8:'10', 9:'52', 10:'27', 11:'97', 12:'81', 13:'92', 14:'23', 15:'99', 16:'27', 17:'44', 18:'64', 19:'17', 20:'20', 21:'50', 22:'87', 23:'42', 24:'71', 25:'09', 26:'30', 27:'40', 28:'02', 29:'88', 30:'83', 31:'83' },
+  8: { 1:'69', 2:'62', 3:'46', 4:'48', 5:'78', 6:'71', 7:'24', 8:'80', 9:'56', 10:'56', 11:'72', 12:'90', 13:'85', 14:'72', 15:'46', 16:'57', 17:'57', 18:'10', 19:'47', 20:'47', 21:'88', 22:'86', 23:'76', 24:'58', 25:'73', 26:'29', 27:'06', 28:'80', 29:'13', 30:'03' },
+  9: { 1:'39', 2:'56', 3:'65', 4:'30', 5:'58', 6:'10', 7:'26', 8:'92', 9:'13', 10:'90', 11:'36', 12:'47', 13:'58', 14:'13', 15:'60', 16:'40', 17:'70', 18:'38', 19:'49', 20:'79', 21:'53', 22:'20', 23:'96', 24:'63', 25:'38', 26:'56', 27:'84', 28:'85', 29:'07', 30:'02', 31:'64' },
+  10: { 1:'43', 2:'39', 3:'40', 4:'98', 5:'28', 6:'14', 7:'93', 8:'92', 9:'07', 10:'85', 11:'09', 12:'24', 13:'52', 14:'92', 15:'77', 16:'01', 17:'58', 18:'87', 19:'29', 20:'70', 21:'45', 22:'72', 23:'44', 24:'76', 25:'02', 26:'94', 27:'54', 28:'37', 29:'01', 30:'97' },
+  11: { 1:'84', 2:'24', 3:'94', 4:'79', 5:'45', 6:'04', 7:'57', 8:'86', 9:'03', 10:'90', 11:'16', 12:'44', 13:'38', 14:'77', 15:'08', 16:'99', 17:'19', 18:'29', 19:'50', 20:'10', 21:'64', 22:'68', 23:'69', 24:'76', 25:'51', 26:'95', 27:'47', 28:'28', 29:'66', 30:'03', 31:'97' }
+};
+
+let isLoggedIn = false;
+let liveState = {
+  themeColor: '#007A3D',
+  festivalTheme: { preset: 'normal', element: 'none', density: 'medium', showBanner: 'off', greeting: '' },
+  games: JSON.parse(JSON.stringify(defaultGames)),
+  years: JSON.parse(JSON.stringify(defaultYears)),
+  manualLiveGameKey: 'disawer',
+  prevLiveGameKey: 'gali',
+  cardSettings: JSON.parse(JSON.stringify(defaultCardSettings)),
+  chartData: {},
+  yearlyChartData: {},
+  lastSyncDate: ''
+};
+
+function buildInitialYearlyData() {
+  return {
+    '2026': {
+      'bombay32': bombay32YearlyData, 'lucknowcity': lucknowcityYearlyData, 'delhibazar': delhiBazarYearlyData,
+      'mpcity': mpcityYearlyData, 'shriganesh': shriGaneshYearlyData, 'shimlasuper': shimlasuperYearlyData,
+      'faridabad': faridabadYearlyData, 'jaisalmernew': jaisalmernewYearlyData, 'ghaziabad': gaziabadYearlyData,
+      'dharavi': dharaviYearlyData, 'gali': galiYearlyData, 'disawer': disawerYearlyData
+    }
+  };
+}
+
+function buildInitialMonthlyData(yearlyObj) {
+  const currentMonth = new Date().getMonth();
+  const res = {};
+  if (yearlyObj) {
+    for (let yr in yearlyObj) {
+      res[yr] = {};
+      for (let key in yearlyObj[yr]) {
+        res[yr][key] = {};
+        const mData = yearlyObj[yr][key][currentMonth];
+        if (mData) {
+          for (let d in mData) { if (mData[d] !== '-') res[yr][key][parseInt(d)] = mData[d]; }
+        }
+      }
+    }
+  }
+  return res;
+}
+
+function getDefaultState() {
+  const initialYearly = buildInitialYearlyData();
+  return {
+    themeColor: '#007A3D',
+    festivalTheme: { preset: 'normal', element: 'none', density: 'medium', showBanner: 'off', greeting: '' },
+    games: JSON.parse(JSON.stringify(defaultGames)),
+    years: JSON.parse(JSON.stringify(defaultYears)),
+    manualLiveGameKey: 'disawer',
+    prevLiveGameKey: 'gali',
+    cardSettings: JSON.parse(JSON.stringify(defaultCardSettings)),
+    chartData: buildInitialMonthlyData(initialYearly),
+    yearlyChartData: initialYearly,
+    lastSyncDate: new Date().toDateString()
+  };
+}
+
+function saveStateToStorage() {
+  const serialized = JSON.stringify(liveState);
+  try { localStorage.setItem(STORAGE_KEY, serialized); } catch (e) {}
+  if (isFirebaseReady && fbDb && isLoggedIn) {
+    fbDb.ref('tk247State').set(liveState).catch(err => alert("Firebase error: " + err.message));
+  }
+  renderAllPublic();
+  if (isLoggedIn) updateLiveBoxAdminStatus();
+}
+
+function loadStateFromStorage() {
+  let loaded = false;
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const def = getDefaultState();
+      const parsed = JSON.parse(saved);
+      liveState = {
+        ...def,
+        ...parsed,
+        festivalTheme: { ...def.festivalTheme, ...(parsed.festivalTheme || {}) },
+        cardSettings: {
+          ...def.cardSettings,
+          ...(parsed.cardSettings || {}),
+          cards: { ...def.cardSettings.cards, ...((parsed.cardSettings && parsed.cardSettings.cards) || {}) }
+        },
+        chartData: (parsed.chartData && Object.keys(parsed.chartData).length) ? parsed.chartData : def.chartData,
+        yearlyChartData: (parsed.yearlyChartData && Object.keys(parsed.yearlyChartData).length) ? parsed.yearlyChartData : def.yearlyChartData
+      };
+      if (!liveState.festivalTheme) liveState.festivalTheme = getDefaultState().festivalTheme;
+      loaded = true;
+    }
+  } catch (e) {}
+  if (!loaded) {
+    liveState = getDefaultState();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(liveState)); } catch (e) {}
+  }
+  applyThemeColor(liveState.themeColor || '#007A3D');
+  applyFestivalEffects(liveState.festivalTheme);
+
+  if (isFirebaseReady && fbDb) {
+    fbDb.ref('tk247State').on('value', (snapshot) => {
+      const val = snapshot.val();
+      if (!val || typeof val !== 'object') return;
+      const def = getDefaultState();
+      liveState = {
+        ...def,
+        ...val,
+        games: Array.isArray(val.games) && val.games.length ? val.games : def.games,
+        years: Array.isArray(val.years) && val.years.length ? val.years : def.years,
+        festivalTheme: { ...def.festivalTheme, ...(val.festivalTheme || {}) },
+        cardSettings: {
+          ...def.cardSettings,
+          ...(val.cardSettings || {}),
+          cards: { ...def.cardSettings.cards, ...((val.cardSettings && val.cardSettings.cards) || {}) }
+        },
+        chartData: (val.chartData && typeof val.chartData === 'object') ? val.chartData : def.chartData,
+        yearlyChartData: (val.yearlyChartData && typeof val.yearlyChartData === 'object') ? val.yearlyChartData : def.yearlyChartData
+      };
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(liveState)); } catch (e) {}
+      applyThemeColor(liveState.themeColor || '#007A3D');
+      applyFestivalEffects(liveState.festivalTheme);
+      renderAllPublic();
+      const activeEl = document.activeElement;
+      const isTypingInAdmin = isLoggedIn && activeEl && document.getElementById('admin-sec')?.contains(activeEl) && (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA');
+      if (isLoggedIn && !isTypingInAdmin) {
+        renderAdminData();
+      } else if (isLoggedIn) {
+        updateLiveBoxAdminStatus();
+      }
+    });
+    const badge = document.getElementById('firebaseStatusBadge');
+    if (badge) badge.innerHTML = '🟢 <strong>Firebase Connected:</strong> Sabhi updates live dikh rahe hain.';
+  }
+}
+
+function adjustHexBrightness(hex, percent) {
+  hex = hex.replace(/^#/, '');
+  if (hex.length === 3) hex = hex.split('').map(c => c + c).join('');
+  const num = parseInt(hex, 16);
+  if (isNaN(num)) return '#005229';
+  let r = Math.min(255, Math.max(0, (num >> 16) + percent));
+  let g = Math.min(255, Math.max(0, ((num >> 8) & 0x00FF) + percent));
+  let b = Math.min(255, Math.max(0, (num & 0x0000FF) + percent));
+  return '#' + ((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1).toUpperCase();
+}
+
+function applyThemeColor(hexColor) {
+  if (!hexColor || !/^#[0-9A-Fa-f]{6}$/.test(hexColor)) return;
+  document.documentElement.style.setProperty('--theme-color', hexColor);
+  document.documentElement.style.setProperty('--theme-dark', adjustHexBrightness(hexColor, -35));
+  document.documentElement.style.setProperty('--theme-light', adjustHexBrightness(hexColor, 185));
+  const hexInput = document.getElementById('themeColorHexInput');
+  const pickerInput = document.getElementById('themeColorPicker');
+  if (hexInput && document.activeElement !== hexInput) hexInput.value = hexColor.toUpperCase();
+  if (pickerInput) pickerInput.value = hexColor;
+}
+
+function applyFestivalEffects(festConfig) {
+  const container = document.getElementById('festivalParticlesContainer');
+  const greetingBar = document.getElementById('festivalGreetingBar');
+  if (!container || !greetingBar) return;
+  const cfg = festConfig || { preset: 'normal', element: 'none', density: 'medium', showBanner: 'off', greeting: '' };
+  if (cfg.showBanner === 'on' && cfg.greeting && cfg.greeting.trim() !== '') {
+    greetingBar.textContent = cfg.greeting.trim();
+    greetingBar.classList.add('active');
+  } else { greetingBar.classList.remove('active'); }
+  container.innerHTML = '';
+  const emojis = ELEMENT_EMOJIS[cfg.element];
+  if (!emojis || emojis.length === 0) return;
+  let count = cfg.density === 'low' ? 12 : (cfg.density === 'high' ? 35 : 22);
+  for (let i = 0; i < count; i++) {
+    const span = document.createElement('span');
+    span.className = 'festival-particle';
+    span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    span.style.left = (Math.random() * 98) + 'vw';
+    span.style.fontSize = (Math.random() * 14 + 14) + 'px';
+    span.style.animationDuration = (Math.random() * 6 + 5).toFixed(2) + 's';
+    span.style.animationDelay = '-' + (Math.random() * 6).toFixed(2) + 's';
+    container.appendChild(span);
+  }
+}
+
+function syncFestivalAdminInputs(cfg) {
+  cfg = cfg || { preset: 'normal', element: 'none', density: 'medium', showBanner: 'off', greeting: '' };
+  document.getElementById('festivalElementSelect').value = cfg.element || 'none';
+  document.getElementById('festivalDensitySelect').value = cfg.density || 'medium';
+  document.getElementById('festivalBannerToggle').value = cfg.showBanner || 'off';
+  document.getElementById('festivalGreetingInput').value = cfg.greeting || '';
+  document.querySelectorAll('.fest-btn').forEach(btn => btn.classList.toggle('active-fest', btn.dataset.fest === cfg.preset));
+}
+
+function applyFestivalPreset(presetKey) {
+  const p = FESTIVAL_PRESETS[presetKey];
+  if (!p) return;
+  document.getElementById('themeColorHexInput').value = p.color;
+  document.getElementById('themeColorPicker').value = p.color;
+  document.getElementById('festivalElementSelect').value = p.element;
+  document.getElementById('festivalDensitySelect').value = p.density;
+  document.getElementById('festivalBannerToggle').value = p.showBanner;
+  document.getElementById('festivalGreetingInput').value = p.greeting;
+  document.querySelectorAll('.fest-btn').forEach(btn => btn.classList.toggle('active-fest', btn.dataset.fest === presetKey));
+  applyThemeColor(p.color);
+  applyFestivalEffects({ preset: presetKey, element: p.element, density: p.density, showBanner: p.showBanner, greeting: p.greeting });
+}
+
+function previewFestivalSettings() {
+  document.querySelectorAll('.fest-btn').forEach(btn => btn.classList.remove('active-fest'));
+  applyFestivalEffects({
+    preset: 'custom',
+    element: document.getElementById('festivalElementSelect').value,
+    density: document.getElementById('festivalDensitySelect').value,
+    showBanner: document.getElementById('festivalBannerToggle').value,
+    greeting: document.getElementById('festivalGreetingInput').value
+  });
+}
+
+function syncColorPickerFromHex() {
+  let val = document.getElementById('themeColorHexInput').value.trim();
+  if (!val.startsWith('#')) val = '#' + val;
+  if (/^#[0-9A-Fa-f]{6}$/.test(val)) { document.getElementById('themeColorPicker').value = val; applyThemeColor(val); }
+}
+function syncHexFromColorPicker() {
+  const val = document.getElementById('themeColorPicker').value;
+  document.getElementById('themeColorHexInput').value = val.toUpperCase();
+  applyThemeColor(val);
+}
+function selectPresetColor(hex) {
+  document.getElementById('themeColorHexInput').value = hex;
+  document.getElementById('themeColorPicker').value = hex;
+  applyThemeColor(hex);
+}
+
+function saveThemeColor() {
+  if (!isLoggedIn) return;
+  let hex = document.getElementById('themeColorHexInput').value.trim();
+  if (!hex.startsWith('#')) hex = '#' + hex;
+  if (!/^#[0-9A-Fa-f]{6}$/.test(hex)) { alert('सही 6-digit Color Code डालें!'); return; }
+  const activeFestBtn = document.querySelector('.fest-btn.active-fest');
+  liveState.themeColor = hex;
+  liveState.festivalTheme = {
+    preset: activeFestBtn ? activeFestBtn.dataset.fest : 'custom',
+    element: document.getElementById('festivalElementSelect').value,
+    density: document.getElementById('festivalDensitySelect').value,
+    showBanner: document.getElementById('festivalBannerToggle').value,
+    greeting: document.getElementById('festivalGreetingInput').value.trim()
+  };
+  applyThemeColor(hex);
+  applyFestivalEffects(liveState.festivalTheme);
+  saveStateToStorage();
+  const msg = document.getElementById('themeColorSuccess');
+  msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3000);
+}
+
+function openAdminLogin() {
+  const navBtn = document.getElementById('adminNavBtn');
+  if (isLoggedIn) { switchTab(navBtn, 'admin-sec'); renderAdminData(); return; }
+  switchTab(navBtn, 'login-sec');
+  document.getElementById('loginPassword').value = '';
+  document.getElementById('loginError').style.display = 'none';
+}
+
+function closeLogin() {
+  const homeBtn = document.querySelector('.nav-container .nav-btn:first-child');
+  if (homeBtn) switchTab(homeBtn, 'home-sec');
+}
+
+function login() {
+  const email = document.getElementById('loginEmail').value.trim();
+  const password = document.getElementById('loginPassword').value.trim();
+  const errorDiv = document.getElementById('loginError');
+  if (!email || !password) { errorDiv.textContent = '❌ Username aur Password dono dalein.'; errorDiv.style.display = 'block'; return; }
+  errorDiv.style.display = 'none';
+  if (!isFirebaseReady || !fbAuth) {
+    if (password.length < 6) {
+      errorDiv.textContent = '❌ Password kam se kam 6 characters ka hona chahiye.';
+      errorDiv.style.display = 'block';
+      return;
+    }
+    isLoggedIn = true;
+    document.getElementById('adminNavBtn').textContent = 'Dashboard';
+    switchTab(document.getElementById('adminNavBtn'), 'admin-sec');
+    renderAdminData();
+    return;
+  }
+  fbAuth.signInWithEmailAndPassword(email, password).then(() => {
+    isLoggedIn = true;
+    document.getElementById('adminNavBtn').textContent = 'Dashboard';
+    switchTab(document.getElementById('adminNavBtn'), 'admin-sec');
+    renderAdminData();
+  }).catch(err => {
+    errorDiv.textContent = '❌ Login Failed: ' + err.message;
+    errorDiv.style.display = 'block';
+  });
+}
+
+function logoutAdmin() {
+  if (isFirebaseReady && fbAuth) fbAuth.signOut();
+  isLoggedIn = false;
+  document.getElementById('adminNavBtn').textContent = 'Login';
+  switchTab(document.querySelector('.nav-container .nav-btn:first-child'), 'home-sec');
+}
+
+function getGamesData() { return liveState.games || defaultGames; }
+function getYearsData() { return liveState.years || defaultYears; }
+function getGameKey(name) { return name.toLowerCase().replace(/[^a-z0-9]/g, ''); }
+
+function collectCurrentCardDrafts() {
+  const settings = JSON.parse(JSON.stringify(liveState.cardSettings || defaultCardSettings));
+  const c = parseInt(document.getElementById('cardCount').value);
+  if (!isNaN(c)) settings.count = Math.min(Math.max(c, 1), 6);
+  for (let i = 1; i <= 6; i++) {
+    const n = document.getElementById('card_name_' + i);
+    const w = document.getElementById('card_wa_' + i);
+    const t = document.getElementById('toggle_' + i);
+    if (!settings.cards[i]) settings.cards[i] = { name: '', whatsapp: '', visible: false };
+    if (n) settings.cards[i].name = n.value.trim() || 'Card #' + i;
+    if (w) settings.cards[i].whatsapp = w.value.trim().replace(/\D/g, '');
+    if (t) settings.cards[i].visible = t.classList.contains('active-toggle');
+  }
+  return settings;
+}
+
+function collectCurrentGameDrafts() {
+  const games = JSON.parse(JSON.stringify(getGamesData()));
+  games.forEach(g => {
+    const n = document.getElementById('edit_game_name_' + g.key);
+    const t = document.getElementById('edit_game_time_' + g.key);
+    const ct = document.getElementById('edit_game_cardtime_' + g.key);
+    const y = document.getElementById('edit_game_yesterday_' + g.key);
+    const td = document.getElementById('edit_game_today_' + g.key);
+    if (n) g.name = n.value.trim() || g.name;
+    if (t) g.time = t.value.trim() || g.time;
+    if (ct) g.cardTime = ct.value.trim();
+    if (y) g.yesterday = y.value.trim();
+    if (td) g.today = td.value.trim();
+  });
+  return games;
+}
+
+function getManualLiveGameKey() {
+  const games = getGamesData();
+  return (liveState.manualLiveGameKey && games.some(g => g.key === liveState.manualLiveGameKey)) ? liveState.manualLiveGameKey : (games[0]?.key || 'disawer');
+}
+
+function setLiveBoxGame() {
+  if (!isLoggedIn) return;
+  const newKey = document.getElementById('liveBoxGameSelect').value;
+  const oldKey = getManualLiveGameKey();
+  if (oldKey && oldKey !== newKey) liveState.prevLiveGameKey = oldKey;
+  liveState.manualLiveGameKey = newKey;
+  saveStateToStorage();
+  const msg = document.getElementById('liveBoxSuccess');
+  msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3000);
+}
+
+function clearSelectedGameTodayResult() {
+  if (!isLoggedIn) return;
+  const key = document.getElementById('liveBoxGameSelect').value;
+  const games = JSON.parse(JSON.stringify(getGamesData()));
+  const g = games.find(x => x.key === key);
+  if (g) g.today = '';
+  liveState.games = games;
+  liveState.manualLiveGameKey = key;
+  saveStateToStorage();
+  renderGameManagerUI();
+  const msg = document.getElementById('liveBoxSuccess');
+  msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3000);
+}
+
+function updateLiveBoxAdminStatus() {
+  const label = document.getElementById('currentLiveBoxGameLabel');
+  const games = getGamesData();
+  const active = games.find(g => g.key === getManualLiveGameKey()) || games[0];
+  if (label && active) label.textContent = active.today ? `${active.name} (Result: ${active.today})` : `${active.name} (WAIT Sun)`;
+}
+
+function renderCardManagerUI() {
+  if (!isLoggedIn) return;
+  const s = liveState.cardSettings || defaultCardSettings;
+  const c = document.getElementById('cardManagerList');
+  c.innerHTML = '';
+  for (let i = 1; i <= 6; i++) {
+    const card = s.cards?.[i] || { name: '', whatsapp: '', visible: false };
+    const div = document.createElement('div');
+    div.className = 'card-item';
+    div.innerHTML = `
+      <div class="card-header">
+        <span class="card-num">🃏 Card #${i}</span>
+        <button class="toggle-btn ${card.visible ? 'active-toggle' : 'inactive-toggle'}" id="toggle_${i}" onclick="toggleCard(${i})">${card.visible ? '✅ Visible' : '❌ Hidden'}</button>
+      </div>
+      <label>Name:</label><input type="text" id="card_name_${i}" value="${escapeHTML(card.name || '')}">
+      <label>WhatsApp Number:</label><input type="text" id="card_wa_${i}" value="${escapeHTML(card.whatsapp || '')}">
+    `;
+    c.appendChild(div);
+  }
+  document.getElementById('cardCount').value = s.count || 1;
+}
+
+function toggleCard(num) {
+  const s = collectCurrentCardDrafts();
+  s.cards[num].visible = !s.cards[num].visible;
+  liveState.cardSettings = s;
+  saveStateToStorage();
+  renderCardManagerUI();
+}
+function saveCardSettings() { liveState.cardSettings = collectCurrentCardDrafts(); saveStateToStorage(); renderCardManagerUI(); document.getElementById('cardSuccess').style.display = 'block'; setTimeout(() => document.getElementById('cardSuccess').style.display = 'none', 3000); }
+function updateCardCountInput() { document.getElementById('cardCount').value = (liveState.cardSettings || defaultCardSettings).count || 1; }
+function updateCardCount() {
+  if (!isLoggedIn) return;
+  const raw = parseInt(document.getElementById('cardCount').value);
+  if (isNaN(raw) || raw < 1 || raw > 6) {
+    alert('कृपया 1 से 6 के बीच संख्या डालें!');
+    document.getElementById('cardCount').value = (liveState.cardSettings || defaultCardSettings).count || 1;
+    return;
+  }
+  liveState.cardSettings = collectCurrentCardDrafts();
+  saveStateToStorage();
+  renderCardManagerUI();
+}
+
+function renderCards() {
+  const wrapper = document.getElementById('boxesWrapper');
+  if (!wrapper) return;
+  wrapper.innerHTML = '';
+  const settings = liveState.cardSettings || defaultCardSettings;
+  const count = settings.count || 1;
+  for (let i = 1; i <= count; i++) {
+    const cardData = settings.cards?.[i];
+    if (!cardData || !cardData.visible) continue;
+    const div = document.createElement('div');
+    div.className = 'khaiwal-wrapper card-gap';
+    const cleanWa = String(cardData.whatsapp || '').replace(/\D/g, ''); const waHref = cleanWa ? `https://wa.me/91${cleanWa}?text=Hello%20${encodeURIComponent(cardData.name || '')}` : '#';
+    div.innerHTML = `
+      <div class="khaiwal-card card-style-${((i - 1) % 6 + 1)}">
+        <p class="top-tagline">सीधे सट्टा कंपनी का No 1 खाईवाल</p>
+        <div class="main-title-container"><span class="red-ring"></span><h1 class="main-title">${escapeHTML(cardData.name || 'Card #' + i)}</h1><span class="red-ring"></span></div>
+        <div class="chart-container"></div>
+        <p class="rates-text">((जोड़ी रेट 10=960/-)) ((हरूफ़ रेट 100=960/-))</p>
+        <p class="trust-text">माँ क़सम पेमेंट में कोई दिक्कत नहीं आयेगी एक बार सेवा का मौका ज़रूर दे</p>
+        <a href="${waHref}" target="_blank" class="whatsapp-btn">
+          <svg class="ws-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.963C16.528 1.981 14.062.96 11.445.96c-5.438 0-9.861 4.37-9.865 9.801-.001 1.736.46 3.431 1.336 4.927L1.87 20.845l5.377-1.411zm12.422-5.143c-.32-.16-1.894-.935-2.188-1.042-.294-.107-.507-.16-.721.16-.214.32-.828 1.042-1.014 1.255-.187.213-.374.24-.694.08-.32-.16-1.352-.499-2.577-1.592-.953-.85-1.597-1.9-1.784-2.22-.187-.32-.02-.493.14-.652.145-.143.32-.374.48-.56.16-.187.213-.32.32-.533.107-.213.053-.4-.027-.56-.08-.16-.721-1.734-.987-2.375-.26-.625-.526-.54-.721-.55-.187-.01-.4-.01-.614-.01-.214 0-.56.08-.854.4-.294.32-1.121 1.1-1.121 2.68 0 1.58 1.148 3.107 1.308 3.32.16.213 2.26 3.45 5.476 4.837.765.33 1.363.528 1.83.677.768.244 1.467.21 2.021.127.618-.093 1.894-.774 2.16-1.48.267-.707.267-1.314.187-1.44-.08-.126-.294-.213-.614-.373z"/></svg>
+          <div class="btn-text-box"><span class="btn-title">WhatsApp</span><span class="btn-subtitle">Click to chat</span></div>
+        </a>
+      </div>
+    `;
+    wrapper.appendChild(div);
+  }
+  const games = getGamesData();
+  const ordered = [...games.filter(g => g.key !== 'disawer'), ...games.filter(g => g.key === 'disawer')];
+  document.querySelectorAll('.chart-container').forEach(container => {
+    container.innerHTML = ordered.map(g => `<div class="chart-row"><span class="market-name">${escapeHTML(g.name)}</span><span class="dots-line"></span><span class="market-time">${escapeHTML(g.cardTime || g.time || '--:--')}</span></div>`).join('');
+  });
+  const supportBtn = document.getElementById('contactSupportWaBtn');
+  if (supportBtn) {
+    let swa = '';
+    for (let i = 1; i <= 6; i++) { if (settings.cards?.[i]?.whatsapp) { swa = settings.cards[i].whatsapp; break; } }
+    const cleanSwa = String(swa || '').replace(/\D/g, ''); supportBtn.href = cleanSwa ? `https://wa.me/91${cleanSwa}?text=Hello%20TAAZA%20KHABAR%20247%20Support` : '#';
+  }
+}
+
+function switchTab(navButton, sectionId) {
+  if (sectionId === 'admin-sec' && !isLoggedIn) { openAdminLogin(); return; }
+  document.querySelectorAll('.nav-container .nav-btn').forEach(btn => btn.classList.remove('active'));
+  navButton.classList.add('active');
+  document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active-section'));
+  document.getElementById(sectionId).classList.add('active-section');
+}
+
+function updateTime() {
+  const now = new Date();
+  const td = document.getElementById('timeDisplay');
+  if (td) td.innerText = `Updated: ${now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}, ${now.toLocaleTimeString('en-US', { hour12: true })}`;
+}
+setInterval(updateTime, 1000); updateTime();
+
+function createStarSvg() {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", "star-svg"); svg.setAttribute("viewBox", "0 0 200 200");
+  const polygon = document.createElementNS("http://www.w3.org/2000/svg", "polygon");
+  polygon.setAttribute("class", "star-polygon-blink");
+  let pts = [];
+  for (let i = 0; i < 32; i++) {
+    let a = Math.PI * i / 16, r = (i % 2 === 0) ? 100 : 75;
+    pts.push(`${(100 + r * Math.cos(a)).toFixed(2)},${(100 + r * Math.sin(a)).toFixed(2)}`);
+  }
+  polygon.setAttribute("points", pts.join(' '));
+  const text = document.createElementNS("http://www.w3.org/2000/svg", "text");
+  text.setAttribute("class", "star-text-blink"); text.setAttribute("x", "100"); text.setAttribute("y", "100");
+  text.setAttribute("text-anchor", "middle"); text.setAttribute("dominant-baseline", "middle");
+  text.textContent = "WAIT";
+  svg.appendChild(polygon); svg.appendChild(text);
+  return svg;
+}
+
+function updateLiveDisplay() {
+  const games = getGamesData();
+  const active = games.find(g => g.key === getManualLiveGameKey()) || games[0];
+  if (!active) return;
+  let prev = games.find(g => g.key === liveState.prevLiveGameKey && g.key !== active.key) || games.find(g => g.key !== active.key && g.today) || games.find(g => g.key !== active.key) || active;
+  document.getElementById("display-name-black").textContent = active.name;
+  const cb = document.getElementById("today-result-container-black"); cb.innerHTML = "";
+  if (active.today) { const d = document.createElement("div"); d.className = "result-number-black"; d.textContent = active.today; cb.appendChild(d); }
+  else { const c = document.createElement("div"); c.className = "sun-container"; c.appendChild(createStarSvg()); cb.appendChild(c); }
+  document.getElementById("display-name-yellow").textContent = prev.name;
+  document.getElementById("display-time-yellow").textContent = prev.time || "--:--";
+  document.getElementById("yesterday-result-yellow").textContent = prev.yesterday || "--";
+  const cy = document.getElementById("today-result-container-yellow"); cy.innerHTML = "";
+  if (prev.today) { const d = document.createElement("div"); d.className = "result-number-yellow"; d.textContent = prev.today; cy.appendChild(d); }
+  else { const c = document.createElement("div"); c.className = "sun-container"; c.appendChild(createStarSvg()); cy.appendChild(c); }
+}
+
+function renderSunTable() {
+  const games = getGamesData();
+  const container = document.getElementById('sunTableInner');
+  if (!container) return;
+  let html = `<div class="sun-table-header"><div class="sun-header-cell">सट्टा का नाम</div><div class="sun-header-cell">कल आया था</div><div class="sun-header-cell">आज का Result</div></div>`;
+  games.forEach(g => {
+    html += `<div class="sun-table-row"><div class="sun-col-left"><span class="sun-title-text">${escapeHTML(g.name)}</span><span class="sun-time-text">${escapeHTML(g.time || '--:--')}</span></div><div class="sun-col-middle">${escapeHTML(g.yesterday || '--')}</div><div class="sun-col-right">${g.today ? escapeHTML(g.today) : '<div class="sun-animation-container"></div>'}</div></div>`;
+  });
+  container.innerHTML = html;
+  container.querySelectorAll('.sun-animation-container').forEach(el => el.appendChild(createStarSvg()));
+}
+
+function renderDropdowns() {
+  const games = getGamesData(), years = getYearsData();
+  ['liveBoxGameSelect', 'gameSelect', 'gameSelectAdmin', 'chartGameSelect', 'yearlyGameSelect'].forEach(id => {
+    const sel = document.getElementById(id); if (!sel) return;
+    const cur = sel.value;
+    sel.innerHTML = games.map(g => `<option value="${g.key}">${g.name}</option>`).join('');
+    if (id === 'liveBoxGameSelect') sel.value = getManualLiveGameKey();
+    else if (cur && games.some(g => g.key === cur)) sel.value = cur;
+  });
+  ['yearlyYearSelect', 'chartYearSelect', 'yearChartSelect'].forEach(id => {
+    const sel = document.getElementById(id); if (!sel) return;
+    const cur = sel.value;
+    const sorted = [...years].sort((a, b) => parseInt(b) - parseInt(a));
+    sel.innerHTML = sorted.map(y => `<option value="${y}">${y}</option>`).join('');
+    if (cur && years.includes(cur)) sel.value = cur;
+  });
+}
+
+let monthlyHighlightActive = false;
+
+function renderMonthlyChart(forceHighlight = false) {
+  if (forceHighlight) monthlyHighlightActive = true;
+  const games = getGamesData(), years = getYearsData();
+  const yr = document.getElementById('yearChartSelect')?.value || years[0];
+  const hl = monthlyHighlightActive ? (document.getElementById('gameSelect')?.value || '') : '';
+  document.getElementById('chartTableHead').innerHTML = `<tr><th>DATE</th>${games.map(g => `<th${g.key === hl ? ' class="highlight-col"' : ''}>${escapeHTML(g.name)}</th>`).join('')}</tr>`;
+  const yearData = liveState.chartData?.[yr] || {};
+  const today = new Date(), m = today.getMonth() + 1;
+  const maxD = String(today.getFullYear()) === String(yr) ? today.getDate() : new Date(parseInt(yr), m, 0).getDate();
+  let rows = '';
+  for (let i = 1; i <= maxD; i++) {
+    rows += `<tr><td class="date-cell">${String(i).padStart(2, '0')}-${String(m).padStart(2, '0')}</td>`;
+    games.forEach(g => { rows += `<td class="result-cell${g.key === hl ? ' highlight-col' : ''}">${escapeHTML(yearData[g.key]?.[i] ?? '--')}</td>`; });
+    rows += '</tr>';
+  }
+  document.getElementById('table-body').innerHTML = rows;
+  const mNames = ["JANUARY","FEBRUARY","MARCH","APRIL","MAY","JUNE","JULY","AUGUST","SEPTEMBER","OCTOBER","NOVEMBER","DECEMBER"];
+  document.getElementById('month-header').textContent = `${mNames[m - 1]} ${yr} RESULT CHART`;
+  document.getElementById('main-title').textContent = `SATTA RECORD CHART ${yr}`;
+}
+
+function renderYearlyChartsSection() {
+  const games = getGamesData(), years = getYearsData();
+  const wrapper = document.getElementById('yearlyChartsWrapper'), views = document.getElementById('chartViewsContainer');
+  wrapper.innerHTML = ''; views.innerHTML = ''; wrapper.style.display = 'block';
+  const sorted = [...years].sort((a, b) => parseInt(b) - parseInt(a));
+  const yd = liveState.yearlyChartData || {};
+  sorted.forEach(year => {
+    const yg = document.createElement('div'); yg.className = 'year-group';
+    yg.innerHTML = `<div class="year-label">${year} - RECORD CHARTS</div><div class="charts-list"></div>`;
+    const list = yg.querySelector('.charts-list');
+    games.forEach(g => {
+      const card = document.createElement('div'); card.className = 'chart-card-box';
+      card.innerHTML = `<p>${escapeHTML(g.name)} CHART ${escapeHTML(year)}</p>`;
+      card.onclick = () => showChartView(g.key, year);
+      list.appendChild(card);
+      let b = '';
+      for (let d = 1; d <= 31; d++) {
+        b += `<tr><td class="date-col">${d}</td>`;
+        for (let m = 0; m < 12; m++) {
+          const val = d <= new Date(parseInt(year), m + 1, 0).getDate() ? (yd[year]?.[g.key]?.[m]?.[d] ?? '--') : '--';
+          b += `<td>${escapeHTML(val)}</td>`;
+        }
+        b += '</tr>';
+      }
+      const v = document.createElement('div'); v.className = 'chart-view'; v.id = `chart-${g.key}-${year}`;
+      v.innerHTML = `<button class="back-btn" onclick="goBackFromChart()">← Back to Charts List</button><div class="chart-card-full"><div class="header-banner">${escapeHTML(g.name)} RECORD CHART ${escapeHTML(year)}</div><div class="chart-scroll"><table><thead><tr class="month-row"><th class="date-header">Date</th><th>Jan</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th><th>Aug</th><th>Sep</th><th>Oct</th><th>Nov</th><th>Dec</th></tr></thead><tbody>${b}</tbody></table></div></div>`;
+      views.appendChild(v);
+    });
+    wrapper.appendChild(yg);
+  });
+}
+
+function showChartView(k, y) {
+  document.getElementById('yearlyChartsWrapper').style.display = 'none';
+  document.querySelectorAll('.chart-view').forEach(v => v.classList.remove('active'));
+  document.getElementById(`chart-${k}-${y}`)?.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function goBackFromChart() {
+  document.querySelectorAll('.chart-view').forEach(v => v.classList.remove('active'));
+  document.getElementById('yearlyChartsWrapper').style.display = 'block';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function saveDailyResultAutoSync() {
+  if (!isLoggedIn) return;
+  const k = document.getElementById('gameSelectAdmin').value;
+  const td = document.getElementById('todayResult').value.trim();
+  const y = document.getElementById('yesterdayResult').value.trim();
+  if (!td && !y) { alert("कृपया कोई नंबर दर्ज करें!"); return; }
+  const games = collectCurrentGameDrafts();
+  const g = games.find(x => x.key === k); if (!g) return;
+  if (td) g.today = td; if (y) g.yesterday = y;
+  liveState.games = games;
+  const now = new Date(), d = now.getDate(), m = now.getMonth(), yr = String(now.getFullYear());
+  if (td) {
+    liveState.chartData[yr] = liveState.chartData[yr] || {};
+    liveState.chartData[yr][k] = liveState.chartData[yr][k] || {};
+    liveState.chartData[yr][k][d] = td;
+    liveState.yearlyChartData[yr] = liveState.yearlyChartData[yr] || {};
+    liveState.yearlyChartData[yr][k] = liveState.yearlyChartData[yr][k] || {};
+    liveState.yearlyChartData[yr][k][m] = liveState.yearlyChartData[yr][k][m] || {};
+    liveState.yearlyChartData[yr][k][m][d] = td;
+  }
+  saveStateToStorage(); renderGameManagerUI();
+  document.getElementById('todayResult').value = ''; document.getElementById('yesterdayResult').value = '';
+  const msg = document.getElementById('dailySuccess'); msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3000);
+}
+
+function startNewDayShift() {
+  if (!isLoggedIn || !confirm("नया दिन शुरू करें?")) return;
+  const games = collectCurrentGameDrafts();
+  const prevActiveKey = getManualLiveGameKey();
+  games.forEach(g => { if (g.today) g.yesterday = g.today; g.today = ''; });
+  liveState.games = games;
+  const disawerGame = games.find(g => g.key === 'disawer');
+  if (disawerGame) {
+    liveState.prevLiveGameKey = 'disawer';
+  } else if (prevActiveKey && games.some(g => g.key === prevActiveKey)) {
+    liveState.prevLiveGameKey = prevActiveKey;
+  }
+  liveState.lastSyncDate = new Date().toDateString();
+  saveStateToStorage();
+  renderGameManagerUI();
+  updateLiveBoxAdminStatus();
+  const msg = document.getElementById('dailySuccess');
+  if (msg) {
+    msg.textContent = '🌅 नया दिन शुरू हो गया! नीचे के बॉक्स में दिसावर सेट हो गया है।';
+    msg.style.display = 'block';
+    setTimeout(() => { msg.style.display = 'none'; }, 3500);
+  }
+}
+
+function saveChartResult() {
+  if (!isLoggedIn) return;
+  const k = document.getElementById('chartGameSelect').value, yr = document.getElementById('chartYearSelect').value;
+  const d = parseInt(document.getElementById('chartDate').value), n = document.getElementById('chartNumber').value.trim();
+  if (isNaN(d) || d < 1 || d > 31 || !n) { alert("सही तारीख और नंबर डालें!"); return; }
+  liveState.chartData[yr] = liveState.chartData[yr] || {};
+  liveState.chartData[yr][k] = liveState.chartData[yr][k] || {};
+  liveState.chartData[yr][k][d] = n;
+  saveStateToStorage();
+  document.getElementById('chartSuccess').style.display = 'block'; setTimeout(() => document.getElementById('chartSuccess').style.display = 'none', 3000);
+}
+
+function saveYearlyChartResult() {
+  if (!isLoggedIn) return;
+  const k = document.getElementById('yearlyGameSelect').value, m = parseInt(document.getElementById('yearlyMonth').value);
+  const d = parseInt(document.getElementById('yearlyDate').value), yr = document.getElementById('yearlyYearSelect').value, n = document.getElementById('yearlyNumber').value.trim();
+  if (isNaN(d) || d < 1 || d > 31 || !n) { alert("सही तारीख और नंबर डालें!"); return; }
+  liveState.yearlyChartData[yr] = liveState.yearlyChartData[yr] || {};
+  liveState.yearlyChartData[yr][k] = liveState.yearlyChartData[yr][k] || {};
+  liveState.yearlyChartData[yr][k][m] = liveState.yearlyChartData[yr][k][m] || {};
+  liveState.yearlyChartData[yr][k][m][d] = n;
+  saveStateToStorage();
+  document.getElementById('yearlySuccess').style.display = 'block'; setTimeout(() => document.getElementById('yearlySuccess').style.display = 'none', 3000);
+}
+
+function renderGameManagerUI() {
+  if (!isLoggedIn) return;
+  const c = document.getElementById('gameManagerList'); c.innerHTML = '';
+  getGamesData().forEach(g => {
+    const div = document.createElement('div'); div.className = 'game-item';
+    div.innerHTML = `<div class="game-header"><span class="game-name-display">${escapeHTML(g.name)}</span><button class="delete-btn" onclick="deleteGame('${escapeHTML(g.key)}')">Delete</button></div>
+    <input type="text" id="edit_game_name_${escapeHTML(g.key)}" value="${escapeHTML(g.name)}">
+    <div class="row-group"><input type="text" id="edit_game_time_${escapeHTML(g.key)}" value="${escapeHTML(g.time || '')}"><input type="text" id="edit_game_cardtime_${escapeHTML(g.key)}" value="${escapeHTML(g.cardTime || '')}"></div>
+    <div class="row-group"><input type="text" id="edit_game_yesterday_${escapeHTML(g.key)}" value="${escapeHTML(g.yesterday || '')}" placeholder="Yesterday"><input type="text" id="edit_game_today_${escapeHTML(g.key)}" value="${escapeHTML(g.today || '')}" placeholder="Today"></div>`;
+    c.appendChild(div);
+  });
+}
+
+function addNewGame() {
+  const n = document.getElementById('newGameName').value.trim(), t = document.getElementById('newGameTime').value.trim(), ct = document.getElementById('newGameCardTime').value.trim();
+  if (!n || !t) { alert("नाम और समय डालें!"); return; }
+  const games = collectCurrentGameDrafts(), k = getGameKey(n);
+  if (games.some(g => g.key === k)) { alert("पहले से मौजूद है!"); return; }
+  games.push({ key: k, name: n, time: t, cardTime: ct || t, yesterday: '', today: '' });
+  liveState.games = games; saveStateToStorage(); renderGameManagerUI();
+}
+function deleteGame(k) {
+  if (!isLoggedIn) return;
+  if (!confirm("डिलीट करें?")) return;
+  const remaining = collectCurrentGameDrafts().filter(g => g.key !== k);
+  liveState.games = remaining;
+  if (liveState.manualLiveGameKey === k) liveState.manualLiveGameKey = remaining[0]?.key || '';
+  if (liveState.prevLiveGameKey === k) liveState.prevLiveGameKey = remaining.find(g => g.key !== liveState.manualLiveGameKey)?.key || '';
+  saveStateToStorage();
+  renderGameManagerUI();
+}
+function saveGameSettings() { liveState.games = collectCurrentGameDrafts(); saveStateToStorage(); renderGameManagerUI(); document.getElementById('gameSuccess').style.display = 'block'; setTimeout(() => document.getElementById('gameSuccess').style.display = 'none', 3000); }
+
+function renderYearlyChartManagerUI() {
+  if (!isLoggedIn) return;
+  const c = document.getElementById('yearlyChartManagerList'); c.innerHTML = '';
+  [...getYearsData()].sort((a, b) => parseInt(b) - parseInt(a)).forEach(y => {
+    const div = document.createElement('div'); div.className = 'year-item';
+    div.innerHTML = `<div class="year-header"><span class="year-display">${y}</span><button class="delete-year-btn" onclick="deleteYear('${y}')">Delete</button></div>`;
+    c.appendChild(div);
+  });
+}
+function addNewYear() {
+  const y = document.getElementById('newYearInput').value.trim();
+  if (!y || y.length !== 4) { alert("सही साल डालें!"); return; }
+  const years = [...getYearsData()]; if (!years.includes(y)) { years.push(y); liveState.years = years; saveStateToStorage(); renderYearlyChartManagerUI(); }
+}
+function deleteYear(y) {
+  if (!isLoggedIn) return;
+  if (!confirm(`${y} और इसका सारा चार्ट डेटा डिलीट करें?`)) return;
+  liveState.years = getYearsData().filter(x => x !== y);
+  if (liveState.chartData && liveState.chartData[y]) delete liveState.chartData[y];
+  if (liveState.yearlyChartData && liveState.yearlyChartData[y]) delete liveState.yearlyChartData[y];
+  saveStateToStorage();
+  renderYearlyChartManagerUI();
+}
+function saveYearlyChartManagerSettings() { saveStateToStorage(); document.getElementById('yearlyChartManagerSuccess').style.display = 'block'; setTimeout(() => document.getElementById('yearlyChartManagerSuccess').style.display = 'none', 3000); }
+function clearTodayTestData() {
+  if (!isLoggedIn) return;
+  if (!confirm("क्या आप आज की तारीख का Daily, Monthly और Yearly टेस्ट डेटा हटाना चाहते हैं?")) return;
+  const now = new Date();
+  const d = now.getDate();
+  const m = now.getMonth();
+  const yr = String(now.getFullYear());
+  liveState.games = collectCurrentGameDrafts().map(g => ({ ...g, today: '' }));
+  if (liveState.chartData && liveState.chartData[yr]) {
+    Object.keys(liveState.chartData[yr]).forEach(k => {
+      if (liveState.chartData[yr][k] && liveState.chartData[yr][k][d] !== undefined) {
+        delete liveState.chartData[yr][k][d];
+      }
+    });
+  }
+  if (liveState.yearlyChartData && liveState.yearlyChartData[yr]) {
+    Object.keys(liveState.yearlyChartData[yr]).forEach(k => {
+      if (liveState.yearlyChartData[yr][k] && liveState.yearlyChartData[yr][k][m] && liveState.yearlyChartData[yr][k][m][d] !== undefined) {
+        delete liveState.yearlyChartData[yr][k][m][d];
+      }
+    });
+  }
+  saveStateToStorage();
+  renderAdminData();
+  const msg = document.getElementById('resetSuccess');
+  if (msg) { msg.textContent = '✅ आज की तारीख का सारा टेस्ट डेटा हटा दिया गया!'; msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3500); }
+}
+
+function wipeAllChartAndDailyData() {
+  if (!isLoggedIn) return;
+  if (!confirm("क्या आप वाकई Daily, Monthly और Yearly चार्ट का सारा डेटा बिल्कुल खाली करना चाहते हैं?")) return;
+  liveState.games = getGamesData().map(g => ({ ...g, yesterday: '', today: '' }));
+  liveState.chartData = {};
+  liveState.yearlyChartData = {};
+  saveStateToStorage();
+  renderAdminData();
+  const msg = document.getElementById('resetSuccess');
+  if (msg) { msg.textContent = '✅ Daily, Monthly और Yearly सारा डेटा खाली हो गया!'; msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3500); }
+}
+
+function resetToDefaultData() {
+  if (!isLoggedIn) return;
+  if (confirm("सारा डेटा डिफ़ॉल्ट 2026 पर रीसेट करें?")) {
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    liveState = getDefaultState();
+    saveStateToStorage();
+    renderAdminData();
+    const msg = document.getElementById('resetSuccess');
+    if (msg) { msg.textContent = '✅ डिफ़ॉल्ट 2026 डेटा रीस्टोर हो गया!'; msg.style.display = 'block'; setTimeout(() => msg.style.display = 'none', 3500); }
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('loginPassword')?.addEventListener('keydown', (e) => { if (e.key === 'Enter') login(); });
+  document.getElementById('loginEmail')?.addEventListener('keydown', (e) => { if (e.key === 'Enter') login(); });
+  document.getElementById('newGameName')?.addEventListener('input', function() { document.getElementById('newGameKey').value = getGameKey(this.value); });
+  document.getElementById('checkChartBtn')?.addEventListener('click', () => {
+    const g = document.getElementById('gameSelect').value, y = document.getElementById('yearChartSelect').value;
+    showChartView(g, y);
+    switchTab(document.querySelector('.nav-container .nav-btn:nth-child(2)'), 'charts-sec');
+  });
+});
+
+function renderAllPublic() {
+  renderSunTable();
+  renderDropdowns();
+  renderMonthlyChart();
+  renderYearlyChartsSection();
+  renderCards();
+  updateLiveDisplay();
+}
+
+function renderAdminData() {
+  if (!isLoggedIn) return;
+  renderGameManagerUI();
+  renderYearlyChartManagerUI();
+  renderCardManagerUI();
+  updateCardCountInput();
+  updateLiveBoxAdminStatus();
+  applyThemeColor(liveState.themeColor || '#007A3D');
+  syncFestivalAdminInputs(liveState.festivalTheme);
+}
+
+if (isFirebaseReady && fbAuth) {
+  fbAuth.onAuthStateChanged((user) => {
+    isLoggedIn = !!user;
+    const btn = document.getElementById('adminNavBtn');
+    if (btn) btn.textContent = user ? 'Dashboard' : 'Login';
+  });
+}
+
+loadStateFromStorage();
+renderAllPublic();
+</script>
+</body>
+</html>
